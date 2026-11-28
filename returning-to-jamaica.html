@@ -1548,6 +1548,8 @@
     .chapter-spacer-brand {font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-style:italic;color:#a0b9b2}
     .reading .chapter-spacer {display:none}
 
+
+.page iframe.return-reel {display:block;width:min(267px,100%);height:auto;aspect-ratio:267/476;margin:12px auto;border:0;}
 </style>
 </head>
 <body>
@@ -3893,7 +3895,37 @@
                 </div>
             </div>
         </section>
-        <section class="chapter tint" id="living">
+        <section id="jamaican-yet-a-foreigner">
+<h2>Jamaican, Yet a Foreigner?</h2>
+<p class="eyebrow">Returning to Jamaica: In Real Time · Five months into my return</p>
+<iframe class="return-reel" title="Facebook Reel — the original conversation" src="https://www.facebook.com/plugins/video.php?height=476&amp;href=https%3A%2F%2Fwww.facebook.com%2Freel%2F2198582670763712%2F&amp;show_text=false&amp;width=267&amp;t=0" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+<p class="fineprint"><a href="https://www.facebook.com/reel/2198582670763712/" target="_blank" rel="noopener noreferrer">Watch the original Reel on Facebook</a></p>
+<h3>My response</h3>
+<p>This is not my experience. Meeting people was easy for me. I do not, however, use the word <em>friends</em> loosely. That word is reserved for those within my inner circle, so it would be more accurate to say that I met associates and familiar faces quite easily.</p>
+<p>I am a social person. I can relate to almost anyone, but I am very selective about whom I hang out with and spend my time with. Those I consider friends, I can count on three fingers. Even since being back, though, I have met tons of people and connected with even more.</p>
+<p>I do understand the feeling of loneliness and isolation, but I experienced that even in crowded rooms in the States and the UK.</p>
+<p>I do not live around family, so I am building everything from scratch. Work, my social environment, romantic relationships, home, networking — everything is from scratch. Thankfully, I have met several people who have helped me navigate the system.</p>
+<p>I was born and raised in Jamaica, lived here until I was nine, and left again at 14. I am familiar with the culture, even though many things have changed. Despite the development, certain cultural and relational elements have remained the same.</p>
+<p>I can imagine how daunting it must be to navigate Jamaica as a foreigner when you were not born here. Interestingly enough, I am viewed as a foreigner until people hear me chat beyond the British-American-Jamaican hybrid accent I carry.</p>
+<p>There is also something about my presence that helps people quickly realise that I am Jamaican, even if my accent gives away the fact that I have lived elsewhere.</p>
+<p>It is still frustrating to be perceived as a foreigner in your own homeland, though.</p>
+<p>Now, I have only been back for five months, so catch me in another two and a half years and see what I have to say.</p>
+<p><strong>Marsha Kerr Talley</strong><br>Live Inspired | Turning Pain Into Possibility™</p>
+<p><a href="#returning-jamaica-27-november-2026">Listen to my voice note from 27 November 2026</a></p>
+</section>
+<section id="returning-jamaica-27-november-2026">
+<h2>I Came Home to Thrive, Not Just Survive</h2>
+<p class="eyebrow">Returning to Jamaica: In Real Time · 27 November 2026 · 12 min 20 sec</p>
+<audio controls preload="none"><source src="jafrustrations.m4a" type="audio/mp4">Your browser does not support audio.</audio>
+<p>Five months into my return, there are moments when I ask myself, “What did I do?” and other moments when I am genuinely excited that I live in Jamaica.</p>
+<p>In this rather candid voice note, I share some of my frustrations with being perceived as a foreigner in my own country, waste and cleanliness, the cost of fruit, inconsistent pricing, bureaucracy, driving and development.</p>
+<p>I came back to Jamaica so I could contribute to the country in my own way, with the skills that I have. But before I can get to the contribution, I need to be able to live here.</p>
+<p>And I do not want to simply survive anywhere anymore. I want to thrive.</p>
+<p class="fineprint">Recorded on 27 November 2026. An informal, unfinished reflection shared as part of my journey home.</p>
+<p><strong>Marsha Kerr Talley</strong><br>Live Inspired | Turning Pain Into Possibility™</p>
+<p><a href="#jamaican-yet-a-foreigner">Read my response to the Facebook Reel</a></p>
+</section>
+<section class="chapter tint" id="living">
             <div class="wrap">
                 <div class="chapter-top">
                     <div class="chapter-media">
@@ -4593,6 +4625,8 @@
             costs: 'Money & the real costs',
             banking: 'Opening a bank account',
             accent: 'Accent & belonging',
+            'jamaican-yet-a-foreigner': 'Jamaican, Yet a Foreigner?',
+            'returning-jamaica-27-november-2026': 'Audio journal · 27 November 2026',
             living: 'Making a life here',
             'finding-my-jamaica': 'Finding My Jamaica',
             conversation: 'The bigger conversation',
@@ -4664,6 +4698,7 @@
             const src = frame.getAttribute('src') || '',
                 m = src.match(/youtube(?:-nocookie)?\.com\/embed\/([^?&/]+)/);
             if (!m) {
+                if (frame.classList.contains('return-reel')) return plainClone(frame);
                 if (src.includes('facebook.com')) {
                     const card = node('div', 'note');
                     card.append(node('p', '', frame.title || 'Facebook conversation'));
@@ -5154,7 +5189,7 @@
             }
             const tocStart = pages.length;
             chapterPages.contents = tocStart;
-            const tocPages = [createPage(null, 'contents-page'), createPage(null, 'contents-page')];
+            const tocPages = Array.from({length: Math.ceil(chapterData.length / 11)}, () => createPage(null, 'contents-page'));
             tocPages.forEach((p, i) => {
                 p.dataset.chapter = 'contents';
                 contentOf(p).append(node('span', 'eyebrow', 'The returning resident’s edition'), node('h2', '', i ? 'Living the story' : 'In this issue'), node('p', 'contents-deck', i ? 'The people, places and possibilities of a life at home.' : 'The practical details. The personal stories. Find the part you need.'))
@@ -5195,7 +5230,7 @@
                 a.href = '#' + ch.id;
                 a.dataset.goto = ch.id;
                 a.append(node('span', '', String(i + 1).padStart(2, '0')), node('span', '', ch.label), node('span', '', String(chapterPages[ch.id] + 1).padStart(2, '0')));
-                contentOf(tocPages[i < 13 ? 0 : 1]).append(a)
+                contentOf(tocPages[Math.floor(i / 11)]).append(a)
             });
             pages.forEach((p, i) => {
                 p.dataset.page = i + 1;
@@ -5252,7 +5287,8 @@
         function go(id) {
             stopVideos();
             const chapter = chapterPages[id] !== undefined ? id : anchorChapter[id];
-            const target = id === 'cover' ? 0 : chapterPages[chapter];
+            const start = id === 'cover' ? 0 : chapterPages[chapter];
+            const target = ['jamaican-yet-a-foreigner','returning-jamaica-27-november-2026'].includes(id) && start !== undefined ? start + 1 : start;
             if (target === undefined)
                 return;
             current = mobile ? target : target - target % 2;
@@ -5467,6 +5503,7 @@
                 document.getElementById('mediaArea').replaceChildren()
         }));
         build();
+        if (location.hash) go(decodeURIComponent(location.hash.slice(1)));
         document.fonts?.ready.then(() => {
             build();
             if (location.hash)
