@@ -7,6 +7,9 @@
     <base href="https://marshakerrtalley.com/">
     <title>Returning to Jamaica — A Living Magazine | Marsha Kerr Talley</title>
     <meta name="description" content="Returning to Jamaica through Marsha Kerr Talley's lived experience: practical guidance, personal stories, local discoveries and an interactive relocation planner.">
+    <link rel="preload" as="image" href="https://marshakerrtalley.com/marsha-strike-a-pose.jpg" fetchpriority="high">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="canonical" href="https://marshakerrtalley.com/returning-to-jamaica">
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
@@ -4673,6 +4676,12 @@
             if (e.nodeType !== 1)
                 return e;
             [e, ...e.querySelectorAll('*')].forEach(x => {
+                if (x.tagName === 'IMG') {
+                    x.loading = 'lazy';
+                    x.decoding = 'async';
+                }
+                if (x.tagName === 'IFRAME') x.loading = 'lazy';
+                if (x.tagName === 'AUDIO' || x.tagName === 'VIDEO') x.preload = 'none';
                 for (const a of [...x.attributes])
                     if (a.name === 'style' || a.name.startsWith('on') || ['width', 'height'].includes(a.name))
                         x.removeAttribute(a.name);
@@ -4725,9 +4734,10 @@
             a.rel = 'noopener';
             a.setAttribute('aria-label', 'Watch ' + (frame.title || 'video') + ' on YouTube');
             const img = node('img');
+            img.loading = 'lazy';
+            img.decoding = 'async';
             img.src = 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg';
             img.alt = frame.title || 'YouTube video';
-            img.loading = 'eager';
             const play = node('span', 'play-mark', '▶');
             play.setAttribute('aria-hidden', 'true');
             a.append(img, play);
@@ -5167,6 +5177,9 @@
             const photo = createPage(null, 'cover-photo');
             const pc = contentOf(photo),
                 im = node('img');
+            im.loading = 'eager';
+            im.setAttribute('fetchpriority', 'high');
+            im.decoding = 'async';
             im.src = heroImage;
             im.alt = 'Marsha Kerr Talley';
             const ct = node('div', 'cover-type');
@@ -5502,9 +5515,10 @@
             if (d.id === 'mediaDialog')
                 document.getElementById('mediaArea').replaceChildren()
         }));
+        const fontsPending = document.fonts && document.fonts.status === 'loading';
         build();
         if (location.hash) go(decodeURIComponent(location.hash.slice(1)));
-        document.fonts?.ready.then(() => {
+        if (fontsPending) document.fonts.ready.then(() => {
             build();
             if (location.hash)
                 go(decodeURIComponent(location.hash.slice(1)))
