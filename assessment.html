@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<meta name="author" content="Marsha Kerr Talley"><meta name="copyright" content="© 2026 Marsha Kerr Talley. All rights reserved.">
+<!-- Original educational design and content © 2026 Marsha Kerr Talley. See intellectual property notice. -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Foundational Literacy and Numeracy Assessment | Marsha Kerr Talley</title>
+<title>Literacy &amp; Numeracy Skills Inventory | Marsha Kerr Talley</title>
 
 <meta name="description"
 content="A foundational literacy and numeracy assessment with skill-level evidence, instructional recommendations and individual intervention plans.">
@@ -376,7 +378,7 @@ a.jump{display:inline-block;padding:10px 14px;background:var(--navy);color:white
       ACADEMIC SKILLS ASSESSMENT
     </p>
 
-    <h1>Foundational Literacy and Numeracy Assessment</h1>
+    <h1>Literacy &amp; Numeracy Skills Inventory</h1>
 
     <p class="literacy-subtitle">
       Identifying foundational reading, writing and mathematics skills to guide targeted instruction and intervention planning.
@@ -472,7 +474,7 @@ a.jump{display:inline-block;padding:10px 14px;background:var(--navy);color:white
   </label>
 </section>
 
-<section class="card no-print" aria-label="Assessment navigation">
+<section class="card no-print"><h2>Save or resume assessment</h2><label>Institution code<input id="institutionCode"></label><button id="resumeInventory">Resume saved work</button><button id="newInventory">Start new assessment</button><button id="saveInventory">Save work</button><p id="inventoryStatus" role="status">Enter institution and learner codes, then start or resume.</p></section><section class="card no-print" aria-label="Assessment navigation">
 <h2>Choose an assessment area</h2>
 <p>Both sections use the same student information. Complete either subject or both; unanswered tasks remain unassessed.</p>
 <a class="jump" href="#literacy-ladder">Reading and writing ladder</a>
@@ -499,7 +501,7 @@ a.jump{display:inline-block;padding:10px 14px;background:var(--navy);color:white
 <h2>Structured Reading and Writing Inventory</h2>
 <p>Administer in sequence, starting at a level the student can attempt successfully. This is an <strong>informal instructional inventory</strong>, not a standardised grade-placement test. Record independent performance before giving support. Use a fresh, comparable probe to confirm progress.</p>
 <div class="notice">For older learners, use age-respectful contexts even when teaching early decoding. Record whether the student read independently, needed prompts, or answered after listening. Jamaican Patois and Standard English differences must not be scored as a disability.</div>
-<h3>A. Word-reading ladder</h3>
+<h3>Letter recognition and letter sounds</h3><p>Show letters individually; record independent naming and sound production separately. Leave untested items blank.</p><div id="letterProbe"></div><label>Practitioner-confirmed pathway<select id="inventoryPath"><option>Not established</option><option>Early Learning</option><option>Reading Foundations</option><option>Foundation</option><option>Developing</option><option>Extend</option></select></label><label>Placement evidence and support conditions<textarea id="inventoryEvidence"></textarea></label><h3>A. Word-reading ladder</h3>
 <p>Show each word separately without pictures or pronunciation cues. Tick words read correctly on the first independent attempt. Groups are <strong>instructional skill bands, not grade-equivalent scores</strong>. The high-frequency selections are original curated samples informed by common word-frequency teaching approaches; they are not the complete Fry or Dolch lists.</p>
 <div id="ladderWords"></div>
 <h3>B. Sentence reading and understanding</h3>
@@ -840,7 +842,7 @@ a.jump{display:inline-block;padding:10px 14px;background:var(--navy);color:white
     Export Data
   </button>
 
-  <div id="results" class="hidden" aria-live="polite"></div>
+  <button type="button" id="sendInventory">Save to Intervention Studio</button><button type="button" id="portableInventory">Download transfer file (JSON)</button><div id="results" class="hidden" aria-live="polite"></div>
 </section>
 
 <!-- EDUCATOR GUIDANCE -->
@@ -950,7 +952,7 @@ a.jump{display:inline-block;padding:10px 14px;background:var(--navy);color:white
     to serve as a standalone diagnostic or eligibility determination.
   </p>
   <p>&copy; 2026 Marsha Kerr Talley. All rights reserved.</p>
-</footer>
+</footer><footer class="assessment-footer">Created and developed by <strong>Marsha Kerr Talley</strong> · Live Inspired | Turning Pain Into Possibility™<br><div class="rights-notice">© 2026 Marsha Kerr Talley. All rights reserved.<details><summary>Copyright &amp; Intellectual Property · Permitted Use · Institutional Licensing</summary><div class="ip-terms"><h3>Copyright &amp; Intellectual Property Notice</h3><p>© 2026 Marsha Kerr Talley. All rights reserved.</p><p>This programme is an original educational resource conceived, designed and developed by Marsha Kerr Talley, drawing upon her professional expertise, educational philosophy, instructional practice and experience working with diverse learners.</p><p>While digital development tools have been used to support its technical implementation, the programme's original human-authored content, instructional design, creative direction and educational architecture remain the intellectual property of Marsha Kerr Talley, to the extent protected by applicable law.</p><p>Access to this programme does not constitute a transfer of ownership, intellectual property rights or permission to reproduce, adapt, redistribute or commercialise the programme.</p><p>No individual, school, college, university, organisation or institution may, without prior written authorisation:</p><ul><li>Copy, clone, reproduce or substantially replicate protected elements of the programme.</li><li>Use artificial intelligence to recreate, extract, adapt or duplicate its protected content or original design.</li><li>Remove, obscure or replace copyright notices, authorship attribution or branding.</li><li>Rebrand, distribute, resell or present the programme as their own work.</li><li>Incorporate protected programme content into another platform, product, training programme or institutional resource.</li><li>Use the programme's protected content or source code for AI training, model development or automated reproduction.</li></ul><p>Permission to access or use this programme is limited, non-exclusive, non-transferable and subject to the conditions established by its creator.</p><p>Sharing a link does not grant permission to reproduce, modify, distribute or commercially exploit the programme.</p><p>All rights not expressly granted are reserved.</p><p>For institutional licensing, authorised reproduction, professional collaboration or commercial use, please contact Marsha Kerr Talley through <a href="mailto:info@marshakerrtalley.com">info@marshakerrtalley.com</a>.</p><h4>Permitted learning use and third-party rights</h4><p>Authorised learners and educators may access the official programme and print, save or transfer assessment records, intervention plans and resources expressly provided for these purposes, for their intended educational use. Confidential learner records must be handled securely. This does not grant permission to reproduce the platform or distribute its protected materials beyond that permission. Statutory exceptions remain unaffected.</p><p>Third-party materials remain subject to their respective owners’ rights. General educational methods are not claimed as exclusive intellectual property.</p></div></details></div></footer>
 
 <script>
 "use strict";
@@ -2249,5 +2251,12 @@ buildLifeSkills();
 
 </script>
 
-</body>
+<script>
+(()=>{const q=id=>document.getElementById(id), params=new URLSearchParams(location.search);q('institutionCode').value=params.get('institution')||'';q('student').value=params.get('student')||'';let active=null,recordId=null;const status=x=>q('inventoryStatus').textContent=x;const key=()=>{let a=q('institutionCode').value.trim(),b=q('student').value.trim();return a&&b?'skills-draft:'+JSON.stringify([a,b]):null};
+q('letterProbe').innerHTML='<details><summary>26 letters — naming and sounds</summary><div class="grid">'+Array.from('mSatpInbDqfRhcLoeugKvjWxyz').map((l,i)=>`<div><strong>${l}</strong>${['Name','Sound'].map(k=>`<label>${k}<select id="letter${i}${k}"><option value="">Not tested</option><option>Correct independently</option><option>Incorrect</option><option>With support</option></select></label>`).join('')}</div>`).join('')+'</div></details>';
+const fields=()=>Array.from(document.querySelectorAll('main input[id],main select[id],main textarea[id]')).filter(e=>!['student','institutionCode','swInventory','swGroup'].includes(e.id));function snapshot(){return {id:recordId,fields:Object.fromEntries(fields().map(e=>[e.id,e.type==='checkbox'?e.checked:e.value])),radios:Array.from(document.querySelectorAll('input[type=radio]:checked')).map(e=>[e.name,e.value]),marks:JSON.parse(JSON.stringify(swMarks)),plans:JSON.parse(JSON.stringify(planDraft))}}function save(){if(!active||active!==key()){status('Start or resume this learner before saving.');return false}try{localStorage.setItem(active,JSON.stringify(snapshot()));status('Saved on this browser.');return true}catch(e){status('Saving failed. Download a transfer file.');return false}}function restore(d){fields().forEach(e=>{if(Object.hasOwn(d.fields,e.id)){if(e.type==='checkbox')e.checked=d.fields[e.id];else e.value=d.fields[e.id]}else if(e.type==='checkbox')e.checked=false;else e.value=e.defaultValue||''});document.querySelectorAll('input[type=radio]').forEach(e=>e.checked=d.radios.some(r=>r[0]===e.name&&r[1]===e.value));Object.keys(swMarks).forEach(k=>delete swMarks[k]);Object.assign(swMarks,d.marks);Object.keys(planDraft).forEach(k=>delete planDraft[k]);Object.assign(planDraft,d.plans||{});renderSightWords();toggleLifeSkills();q('results').classList.add('hidden')}
+q('resumeInventory').onclick=()=>{try{let k=key(),raw=k&&localStorage.getItem(k);if(!raw)return status('No saved assessment for these codes.');let d=JSON.parse(raw);restore(d);active=k;recordId=d.id;status('Saved assessment restored.')}catch(e){status('Could not restore assessment.')}};q('newInventory').onclick=()=>{let k=key();if(!k)return status('Enter both codes.');if(!confirm('Start a fresh assessment? Existing draft for these codes will be replaced.'))return;document.querySelectorAll('main input,main textarea,main select').forEach(e=>{if(['student','institutionCode','swInventory','swGroup'].includes(e.id))return;if(e.type==='radio'||e.type==='checkbox')e.checked=false;else if(e.tagName==='SELECT')e.selectedIndex=0;else e.value=''});Object.keys(swMarks).forEach(k=>delete swMarks[k]);Object.keys(planDraft).forEach(k=>delete planDraft[k]);renderSightWords();toggleLifeSkills();q('results').classList.add('hidden');q('date').value=new Date().toISOString().slice(0,10);active=k;recordId=crypto.randomUUID?.()||Date.now().toString();save()};q('saveInventory').onclick=save;document.addEventListener('change',()=>{if(active===key())save()});document.addEventListener('input',()=>{if(active===key())save()});
+function payload(){if(!active||active!==key())throw Error('Start or resume assessment first.');let d=collect(), evidence=q('inventoryEvidence').value.trim(),path=q('inventoryPath').value;if(path!=='Not established'&&!evidence)throw Error('Record direct evidence before confirming placement.');return {type:'studio-skills-v1',id:recordId,institution:q('institutionCode').value.trim(),student:d.student,date:d.date||new Date().toISOString().slice(0,10),pathway:path,evidence,letters:Array.from('mSatpInbDqfRhcLoeugKvjWxyz').map((letter,i)=>({letter,name:q('letter'+i+'Name').value,sound:q('letter'+i+'Sound').value})),data:d}}function transfer(download){try{let b=payload();if(download){let u=URL.createObjectURL(new Blob([JSON.stringify(b,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='skills-inventory-'+b.student+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}else{localStorage.setItem('studio-inbox-'+b.id,JSON.stringify(b));status('Sent to browser inbox. Open Intervention Studio and import.');alert('Saved to Intervention Studio browser inbox.')} }catch(e){alert(e.message)}}q('sendInventory').onclick=()=>transfer(false);q('portableInventory').onclick=()=>transfer(true);
+const prev=generateReport;generateReport=function(mode){prev(mode);if(mode!=='numeracy'){let rows=Array.from('mSatpInbDqfRhcLoeugKvjWxyz').map((l,i)=>[l,q('letter'+i+'Name').value,q('letter'+i+'Sound').value]).filter(x=>x[1]||x[2]);q('results').insertAdjacentHTML('beforeend','<div class="panel"><h3>Letter knowledge and placement</h3>'+rows.map(x=>'<p>'+esc(x.join(' — '))+'</p>').join('')+'<p>'+esc(q('inventoryPath').value)+' — '+esc(q('inventoryEvidence').value)+'</p></div>')}};
+})();</script></body>
 </html>
