@@ -306,6 +306,46 @@ button.listen-control svg{width:15px;height:15px;flex:none}
 .motion-audio-control{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:.45rem 0}
 @media(max-width:480px){.listen-heading>h2,.listen-heading>h3{flex-basis:100%}button.listen-control{margin-bottom:.25rem}}
 @media print{.listen-control,.listen-status,.motion-audio-control{display:none!important}}
+/* Week 3 Creative Studio — purposeful, uncluttered and keyboard accessible. */
+.creative-hero{background:#183d36;color:#f7f3e9;padding:clamp(1.25rem,3vw,2.5rem);border-radius:4px;border-top:3px solid #b69b68;margin-bottom:1.3rem}
+.creative-hero h2{color:#fff9ed;font-size:clamp(2rem,4vw,3.2rem);margin:0 0 .65rem}.creative-hero p{max-width:860px;color:#e4e9dd;margin:.5rem 0}.creative-hero .listen-control{color:#eee8d4;border-color:#a9b9a5;background:transparent}.creative-hero .listen-control:hover{color:#193d36;background:#e7e9dc}
+.creative-choices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.85rem;margin:1.2rem 0}
+button.creative-choice{background:#fcfaf4;color:var(--dark);border:1px solid #cbd0c2;border-radius:4px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;text-align:left;padding:1rem;gap:.45rem;min-height:136px;box-shadow:none}
+button.creative-choice[aria-pressed=true]{border-color:#8d784d;background:#e8eee4;box-shadow:inset 0 -3px #a98a55}
+.creative-choice strong{font-family:var(--display);font-size:1.3rem;font-weight:400;line-height:1.2}.creative-choice span{font-size:.81rem;font-weight:400;color:#4b6257;line-height:1.42}
+.creative-choice canvas{width:100%;height:55px;object-fit:contain;object-position:left center;pointer-events:none}
+.creative-activity{border-top:2px solid #a78b56}.creative-activity h2{margin-top:0}.creative-activity .creative-instruction{max-width:900px}
+.creative-split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:1.5rem;align-items:start}
+.creative-art-frame{position:relative;overflow:hidden;border:1px solid #c9ccbd;background:#fcfbf5;border-radius:4px}
+.creative-art-frame canvas{display:block;width:100%;height:auto;touch-action:none;cursor:crosshair;outline-offset:-4px}.creative-art-frame canvas:focus-visible{outline:3px solid #9f7e48}
+.creative-cursor{position:absolute;width:18px;height:18px;transform:translate(-50%,-50%);border:1px solid #986e38;border-radius:50%;pointer-events:none;display:none}
+.creative-art-frame:focus-within .creative-cursor{display:block}
+.creative-swatches{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0}
+button.creative-swatch{border:2px solid #d2d3c8;border-radius:50%;width:43px;height:43px;min-height:43px;padding:0;color:white;box-shadow:none}
+button.creative-swatch[aria-pressed=true]{outline:2px solid #244c42;outline-offset:3px}
+.creative-picture{width:100%;height:auto;display:block;border:1px solid #bcc7b8;background:#eee9dd;border-radius:4px}
+.creative-activity .toolbar{gap:.6rem;flex-wrap:wrap}.creative-activity select{max-width:100%}
+.creative-step{background:#edf0e7;border-left:3px solid #ac915e;padding:.85rem 1rem;margin:1rem 0;min-height:70px}.creative-step strong{color:#23483c}
+.creative-cue{background:#173d37;color:#f4f0e6;padding:1rem 1.2rem;border-radius:3px;margin-top:.6rem;min-height:105px}.creative-cue strong{font-family:var(--display);font-weight:400;font-size:1.7rem;color:#fff9ed;display:block}.creative-cue p{margin:.2rem 0;font-size:.91rem;color:#e0e9dd}.creative-count{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:5px;margin:.85rem 0}.creative-count span{height:5px;background:#cad1c2;border-radius:5px}.creative-count span.on{background:#ae8c57}
+.creative-seq{display:grid;grid-template-columns:minmax(82px,1.55fr) repeat(8,minmax(0,1fr));gap:5px;align-items:center;margin:.75rem 0}
+.creative-seq-label{font-size:.84rem;font-weight:700;color:#3f574b;text-align:left;padding-right:.25rem}
+.creative-seq button{padding:0;min-height:38px;aspect-ratio:1;border-radius:4px;background:#f3f1e9;border:1px solid #c2c7b8;color:#325448;box-shadow:none;font-size:.86rem}
+.creative-seq button[aria-pressed=true]{background:#3b6657;color:#fff;border-color:#284d41}
+.creative-seq button.creative-playing-col{outline:2px solid #b5894d;outline-offset:-3px}
+.creative-seq .creative-beat{font-variant-numeric:tabular-nums;text-align:center;font-size:.72rem;color:#617366}
+.creative-seq .creative-beat.creative-playing-col{font-weight:800;color:#6f4f21;text-decoration:underline}
+.creative-note-keys{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.5rem;margin:.75rem 0}
+.creative-note-keys button{min-height:76px;background:#fbf9ee;color:#23483c;border-color:#b7c2b3;border-radius:3px;font-family:var(--display);font-weight:400;font-size:1.45rem;box-shadow:inset 0 -5px #e0ded2}
+.creative-note-keys button.pressed{background:#d6e5d8;transform:translateY(2px);box-shadow:none}
+.creative-audio-label{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin:.8rem 0;font-size:.86rem}.creative-audio-label input[type=range]{max-width:185px;width:100%;accent-color:#315849}
+.creative-reflection{border-top:2px solid #a98a55}.creative-reflection .two-fields{align-items:start}.creative-reflection textarea{min-height:90px}
+.creative-status{color:#52675e;font-size:.84rem;min-height:1.3em;margin:.55rem 0}
+.creative-jump{border-left:3px solid #a98a55;background:#edf0e7;padding:1rem 1.1rem;margin:1.2rem 0}.creative-jump h3{margin:0 0 .35rem}.creative-jump p{margin:0 0 .6rem}
+@media(max-width:1000px){.creative-choices{grid-template-columns:repeat(2,minmax(0,1fr))}.creative-split{grid-template-columns:1fr}.creative-picture{max-width:620px;margin:auto}}
+@media(max-width:550px){.creative-choices{gap:.55rem}button.creative-choice{padding:.8rem;min-height:125px}.creative-choice strong{font-size:1.15rem}.creative-choice span{font-size:.77rem}.creative-seq{gap:3px;grid-template-columns:minmax(68px,1.6fr) repeat(8,minmax(0,1fr))}.creative-seq-label{font-size:.71rem}.creative-seq button{min-height:32px;aspect-ratio:auto;font-size:.72rem}.creative-note-keys{gap:.35rem}.creative-note-keys button{min-height:65px}.creative-cue strong{font-size:1.4rem}}
+@media print{.creative-choices,.creative-activity,.creative-jump{display:none!important}}
+#creativeSequencer{overflow-x:auto;padding:3px;scrollbar-width:thin}
+@media(max-width:550px){.creative-seq{min-width:398px;grid-template-columns:76px repeat(8,minmax(36px,1fr))}.creative-seq button{min-height:40px}}
 </style></head><body>
 <a class="skip" href="#main">Skip to programme content</a>
 <header class="topbar"><div class="brand"><div class="brand-mark" aria-hidden="true">M</div><div><div class="brand-name">Marsha Kerr Talley</div><div class="brand-line">Live Inspired | Turning Pain Into Possibility™</div></div></div><div class="header-actions"><div class="modecontrol" aria-label="Programme view"><button type="button" id="independentMode" aria-pressed="true">Independent programme</button><button type="button" id="guidedMode" aria-pressed="false">Guided sessions</button></div><button class="secondary small" type="button" id="privacyHeader" data-go="privacy">Save &amp; privacy</button><span class="saved" id="saveStatus" role="status">Private session • not saved</span></div></header>
@@ -381,12 +421,13 @@ const weeks = [
  title:"Regulation, Recovery & Emotional Awareness",
  description:"Build a practical toolkit to pause, name what you are experiencing and support yourself through everyday demands.",
  focus:"Respond rather than escalate", outcome:"Develop emotional vocabulary and practise a choice of small regulation and recovery tools that fit your needs.",
- objectives:["Differentiate emotional experience, capacity and chosen behaviour.","Try practical present-focused tools with permission to stop.","Build a personalised recovery menu and practise using it at amber."],
+ objectives:["Differentiate emotional experience, capacity and chosen behaviour.","Try practical present-focused tools with permission to stop.","Build a personalised recovery menu and practise using it at amber.","Distinguish restorative creative engagement from avoiding an unresolved concern."],
  lessons:[
  ["Emotions offer information, not instructions","Emotions can tell us something feels important, uncertain, painful or meaningful. Multiple emotions can coexist. ‘I am angry’ does not mean ‘I must act angrily’. Naming an emotion may help you describe what is happening, but there is no requirement to label a feeling perfectly."],
  ["Regulation is not suppression","Regulation means responding to your experience in ways that support safe, purposeful action. It is not constant calm, pretending you are fine or judging yourself for feeling. Sometimes the appropriate action is rest, movement, a conversation, support or changing conditions."],
  ["A pause creates a possible choice","When appropriate, shift attention toward the present: notice what you can see or hear, feel your feet supported if comfortable, or name the task in front of you. Keep breathing comfortable; do not force deep breaths or hold your breath. If an exercise worsens distress, stop and choose something else. These are educational self-help options, not treatments."],
- ["Recovery belongs in the plan","Rest and restoration are not rewards for achieving everything. Consider practical supports: sleep routines, enjoyable activity, time outdoors if accessible, food and hydration, connection, and a reduced workload where possible. Select what is realistic, accessible and safe for you."]
+ ["Recovery belongs in the plan","Rest and restoration are not rewards for achieving everything. Consider practical supports: sleep routines, enjoyable activity, time outdoors if accessible, food and hydration, connection, and a reduced workload where possible. Select what is realistic, accessible and safe for you."],
+ ["Find something you love","Sometimes, we are not sad. We are bored. Sometimes, we experience both. Recognising what we need can help us choose rest, connection, meaningful engagement or support. Explore activities for pleasure and curiosity, even when nobody else is there to share them. A hobby can give attention somewhere worthwhile to go, while you still make time to address feelings, relationships or circumstances that require attention."]
  ],
  scenario:{title:"An emotionally charged conversation",story:"Morgan is disappointed by a colleague's decision. He wants to send an immediate accusatory message, but also values professional respect and a fair hearing.",question:"Which action allows feeling without acting impulsively?",choices:[["Send the first draft immediately.","This may escalate the interaction and conflicts with his stated intention."],["Tell yourself that disappointment is unacceptable.","Suppressing or judging the feeling is not the same as responding skilfully."],["Name the disappointment, step away if safe, then draft a factual request for discussion.","Yes. He acknowledges the experience and considers a response that fits the situation and his values."]],best:2},
  activities:[
@@ -556,6 +597,7 @@ const circleCases=[
 ];
 
 const tabOrder=["learn","practise","menu","daily","review"];
+const weekTabOrder=n=>n===3?["learn","practise","creative","menu","daily","review"]:tabOrder;
 const pauseOptions=[
  {name:"Look around",description:"Choose one neutral object nearby. Notice its shape, colour or texture. Let your eyes move naturally around the room. You can stop or look away at any time."},
  {name:"Gentle movement",description:"If comfortable and safe for your body, adjust your seated position or make a small natural movement. If movement is not suitable, remain still or choose a different option."},
@@ -700,6 +742,7 @@ function stopFilmSpeech(reset=true){
  filmSpeechActive=false;if(reset)filmChapter=-1;
 }
 function readSection(b){
+ if(creativeBeatTimer!==null)stopCreativeBeat();if(creativeDanceTimer!==null)stopCreativeDance();stopCreativeSound();
  const same=readButton===b;
  stopReading();
  if(same)return;
@@ -851,8 +894,8 @@ const $=(s,root=document)=>root.querySelector(s);
 const $$=(s,root=document)=>[...root.querySelectorAll(s)];
 const esc=(s="")=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const KEY="mkt-great-reset-workbook-v1";
-const validPages=["home","journey","toolkit","checkin",...weeks.map((_,i)=>"week"+(i+1)),"wheel","pause","planner","history","baseline","completion","privacy"];
-const routeNames={home:"Programme home",journey:"The six-week journey",toolkit:"Personal toolkit",checkin:"Capacity check-in",wheel:"Emotion wheel",pause:"Pause & Reset",planner:"Weekly planner",history:"Check-in journal",baseline:"Learning reflection",completion:"Completion & next steps",privacy:"Save & privacy"};
+const validPages=["home","journey","toolkit","checkin","creative",...weeks.map((_,i)=>"week"+(i+1)),"wheel","pause","planner","history","baseline","completion","privacy"];
+const routeNames={creative:"Creative studio",home:"Programme home",journey:"The six-week journey",toolkit:"Personal toolkit",checkin:"Capacity check-in",wheel:"Emotion wheel",pause:"Pause & Reset",planner:"Weekly planner",history:"Check-in journal",baseline:"Learning reflection",completion:"Completion & next steps",privacy:"Save & privacy"};
 weeks.forEach((w,i)=>routeNames["week"+(i+1)]="Week "+(i+1)+" · "+w.title);
 const fresh=()=>({version:1,values:{},completed:{},checkins:[],page:"home",mode:"independent",tabs:{},wheelPick:"",wheelRotation:0});
 let state=fresh(),persist=false,saveError=false;
@@ -864,14 +907,14 @@ function sanitize(raw){
  if(Array.isArray(raw.checkins))s.checkins=raw.checkins.slice(0,1000).filter(x=>x&&typeof x==="object"&&["red","amber","green"].includes(x.colour)&&typeof x.date==="string"&&!isNaN(Date.parse(x.date))).map((x,i)=>({id:"import-"+Date.now()+"-"+i,date:x.date.slice(0,40),colour:x.colour,period:["Morning","Afternoon","Evening","Before a session","After a session","Any time"].includes(x.period)?x.period:"Any time",context:String(x.context||"").slice(0,12000),need:String(x.need||"").slice(0,12000),week:Math.min(6,Math.max(0,Number(x.week)||0))}));
  if(validPages.includes(raw.page))s.page=raw.page;
  // Old backups can be restored; a facilitator session is never restored or stored.
- for(let i=1;i<=6;i++)if(raw.tabs&&tabOrder.includes(raw.tabs[i]))s.tabs[i]=raw.tabs[i];
+ for(let i=1;i<=6;i++)if(raw.tabs&&weekTabOrder(i).includes(raw.tabs[i]))s.tabs[i]=raw.tabs[i];
  if(emotions.some(e=>e.word===raw.wheelPick)){s.wheelPick=raw.wheelPick; s.wheelRotation=(360-(emotions.findIndex(e=>e.word===s.wheelPick)*30+15))%360;}
  return s;
 }
 try{const stored=localStorage.getItem(KEY);if(stored){state=sanitize(JSON.parse(stored));persist=true}}catch(e){saveError=true}
 let page=validPages.includes(location.hash.slice(1))?location.hash.slice(1):state.page;
 let participantState=state, guidedWeek=1, guidedTab="agenda";
-const guidedPages=["home","journey","toolkit","checkin","wheel","pause","planner","privacy",...weeks.map((_,i)=>"week"+(i+1))];
+const guidedPages=["home","journey","toolkit","checkin","creative","wheel","pause","planner","privacy",...weeks.map((_,i)=>"week"+(i+1))];
 let plannerWeek=1, wheelBusy=false, wheelTimer=0, wheelGeneration=0, wheelReturn="week3";
 const fields=()=>state.values;
 const val=(k,d="")=>Object.prototype.hasOwnProperty.call(fields(),k)?fields()[k]:d;
@@ -968,7 +1011,7 @@ function journeyPage(){
 }
 function toolkitPage(){
  const guided=state.mode==="guided";
- const items=[["Capacity check-in","Notice your present capacity and choose a supportive next step.","checkin"],["Emotion wheel","Explore emotional vocabulary and creative expression.","wheel"],["Pause & Reset","Choose a brief practice that fits the moment.","pause"],["Weekly planner","Protect priorities, limits, recovery and support.","planner"]];
+ const items=[["Capacity check-in","Notice your present capacity and choose a supportive next step.","checkin"],["Emotion wheel","Explore emotional vocabulary and creative expression.","wheel"],["Pause & Reset","Choose a brief practice that fits the moment.","pause"],["Creative studio","Find something you love through planting, drawing, movement and making music.","creative"],["Weekly planner","Protect priorities, limits, recovery and support.","planner"]];
  if(!guided)items.push(["Check-in journal","Return to check-ins you have chosen to record.","history"],["Learning reflection","Reflect on your learning before and after the programme.","baseline"]);
  return `${header(guided?"Session resources":"Personal resources",guided?"Session tools":"Your personal toolkit","Practical tools designed to be revisited throughout the six weeks and beyond.")}<div class="toolkit-grid">${items.map(([name,desc,p])=>`<article class="panel tool-card"><h2>${esc(name)}</h2><p class="muted">${esc(desc)}</p>${goButton("Open tool",p,"secondary")}</article>`).join("")}</div>`;
 }
@@ -1015,7 +1058,7 @@ function downloadChanceHandout(){
 function lessonHTML(w,n){
  const s=w.scenario, picked=val("w"+n+".scenario");return `<section class="panel">${listenHeading("h2","What we are learning",w.outcome+" By the end of this week, you will have explored how to: "+w.objectives.join(" "))}<p>${esc(w.outcome)}</p><div class="objective"><strong>By the end of this week, you will have explored how to:</strong><ul>${w.objectives.map(o=>"<li>"+esc(o)+"</li>").join("")}</ul></div>
  ${motionLesson(n)}${publishedFounderVideo(n)}
- ${w.lessons.map(([t,p])=>`<div class="lesson">${listenHeading("h3",t,t+". "+p)}<p>${esc(p)}</p></div>`).join("")}</section>
+ ${w.lessons.map(([t,p])=>`<div class="lesson">${listenHeading("h3",t,t+". "+p)}<p>${esc(p)}</p></div>`).join("")}${n===3?`<div class="creative-jump"><h3>Try something creative</h3><p>Plant, draw, move or make music in the Creative Studio. Notice what engages you and what you would like to explore beyond the workbook.</p>${button("Open Creative Studio","open-creative","secondary")}</div>`:""}</section>
  ${n===4?chanceGuideContent()+forgivenessFeature():""}${state.mode!=="guided"?visualCompanion(n):""}<section class="panel"><p class="eyebrow">Apply the learning</p>${listenHeading("h2",s.title,s.title+". "+s.story+" "+s.question+" "+s.choices.map((c,i)=>"Choice "+(i+1)+". "+c[0]).join(" "))}<p>${esc(s.story)}</p><h3>${esc(s.question)}</h3><div role="group" aria-label="Choose a response">${s.choices.map((c,i)=>`<button class="choice" data-choice="${i}" data-week="${n}" aria-pressed="${String(i)===picked}">${esc(c[0])}</button>`).join("")}</div><div id="scenarioFeedback" class="notice" role="status" ${picked===""?"hidden":""}>${picked!==""&&s.choices[Number(picked)]?esc(s.choices[Number(picked)][1]):""}</div><p class="tiny muted">The case is fictional. The purpose is to think through options, not grade your emotions.</p></section>`;
 }
 function activityHTML(w,n){
@@ -1032,12 +1075,12 @@ function weekPage(n){
  if(guided){
   guidedWeek=n;
   const tab=guidedTab;
-  const tabs=[["agenda","Session plan"],["learn","Teach"],["visual","Visuals & video"],["practise","Core activities"],["menu","Practice menu"],["review","Reflect & discuss"],["daily","Take-away practice"]];
-  return `${header("Guided session · Week "+n+" of 6",w.title,w.description)}<div class="session-note spread"><p class="tiny muted">Facilitator material · Use only anonymous examples or temporary shared responses.</p>${goButton("Return to workspace","home","secondary small")}</div><div class="subnav" role="group" aria-label="Guided session stages">${tabs.map(([k,t])=>`<button data-guided-tab="${k}" data-week="${n}" aria-pressed="${tab===k}">${t}</button>`).join("")}</div>${tab==="agenda"?guideCard(w,n):tab==="learn"?lessonHTML(w,n):tab==="visual"?visualStudioHTML(n):tab==="practise"?activityHTML(w,n):tab==="menu"?practiceMenuHTML(n):tab==="daily"?dailyHTML(w,n):`<section class="panel"><h2>Discussion and reflection</h2><p class="muted">Choose questions based on the participant’s preferences. No response needs to be written.</p><ul>${w.guide.discussion.map(q=>"<li>"+esc(q)+"</li>").join("")}</ul><h3>Close the session</h3><p>${esc(w.guide.close)}</p></section>`+reviewHTML(w,n)}
+  const tabs=[["agenda","Session plan"],["learn","Teach"],["visual","Visuals & video"],["practise","Core activities"],...(n===3?[["creative","Creative studio"]]:[]),["menu","Practice menu"],["review","Reflect & discuss"],["daily","Take-away practice"]];
+  return `${header("Guided session · Week "+n+" of 6",w.title,w.description)}<div class="session-note spread"><p class="tiny muted">Facilitator material · Use only anonymous examples or temporary shared responses.</p>${goButton("Return to workspace","home","secondary small")}</div><div class="subnav" role="group" aria-label="Guided session stages">${tabs.map(([k,t])=>`<button data-guided-tab="${k}" data-week="${n}" aria-pressed="${tab===k}">${t}</button>`).join("")}</div>${tab==="agenda"?guideCard(w,n):tab==="learn"?lessonHTML(w,n):tab==="visual"?visualStudioHTML(n):tab==="practise"?activityHTML(w,n):tab==="creative"&&n===3?creativeStudioHTML():tab==="menu"?practiceMenuHTML(n):tab==="daily"?dailyHTML(w,n):`<section class="panel"><h2>Discussion and reflection</h2><p class="muted">Choose questions based on the participant’s preferences. No response needs to be written.</p><ul>${w.guide.discussion.map(q=>"<li>"+esc(q)+"</li>").join("")}</ul><h3>Close the session</h3><p>${esc(w.guide.close)}</p></section>`+reviewHTML(w,n)}
   <div class="footnav">${goButton("Session workspace","home","secondary")}${button("Back to session plan","guided-launch","secondary",'data-week="'+n+'" data-stage="agenda"')}${button("Print blank learning materials","print-week-blank","secondary",'data-week="'+n+'"')}</div>`;
  }
  const tab=state.tabs[n]||"learn";
- return `${header("Week "+n+" of 6",w.title,w.description)}<div class="spread week-heading-meta"><span class="focus-line">${esc(w.focus)}</span><div class="toolbar">${button("Print blank week","print-week-blank","secondary small",'data-week="'+n+'"')}${button("Print my week","print-week","secondary small",'data-week="'+n+'"')}</div></div><div class="subnav" role="group" aria-label="Week sections">${[["learn","Learn"],["practise","Activities"],["menu","Practice menu"],["daily","7-day practice"],["review","Weekly review"]].map(([k,t])=>`<button data-tab="${k}" data-week="${n}" aria-pressed="${k===tab}">${t}</button>`).join("")}</div>${tab==="learn"?lessonHTML(w,n):tab==="practise"?activityHTML(w,n):tab==="menu"?practiceMenuHTML(n):tab==="daily"?dailyHTML(w,n):reviewHTML(w,n)}
+ return `${header("Week "+n+" of 6",w.title,w.description)}<div class="spread week-heading-meta"><span class="focus-line">${esc(w.focus)}</span><div class="toolbar">${button("Print blank week","print-week-blank","secondary small",'data-week="'+n+'"')}${button("Print my week","print-week","secondary small",'data-week="'+n+'"')}</div></div><div class="subnav" role="group" aria-label="Week sections">${[["learn","Learn"],["practise","Activities"],...(n===3?[["creative","Creative studio"]]:[]),["menu","Practice menu"],["daily","7-day practice"],["review","Weekly review"]].map(([k,t])=>`<button data-tab="${k}" data-week="${n}" aria-pressed="${k===tab}">${t}</button>`).join("")}</div>${tab==="learn"?lessonHTML(w,n):tab==="practise"?activityHTML(w,n):tab==="creative"&&n===3?creativeStudioHTML():tab==="menu"?practiceMenuHTML(n):tab==="daily"?dailyHTML(w,n):reviewHTML(w,n)}
  <div class="footnav"><div class="toolbar">${n>1?goButton("← Week "+(n-1),"week"+(n-1)):goButton("← Programme home","home")}</div><div class="toolbar">${tab!=="learn"?button("Previous section","prev-tab","secondary",'data-week="'+n+'"'):""}${tab!=="review"?button("Next section →","next-tab","",'data-week="'+n+'"'):n<6?goButton("Week "+(n+1)+" →","week"+(n+1),""):goButton("Completion & next steps →","completion","")}</div></div>`;
 }
 function wheelPage(){
@@ -1080,13 +1123,273 @@ function privacyPage(){
  return `${header("Your information","Save & privacy","Choose how you work. The programme does not submit your reflections, names or check-ins to a server. It uses no external login or database. Optional external links and the on-demand video player contact their providers only if you choose to open or load them; they may have their own data practices.")}<section class="panel"><h2>Work privately</h2><p>By default the programme holds your reflections only in the current open tab. Reloading, closing this tab or switching devices may lose your work unless you enable browser saving or export a backup.</p><div class="privacy-box"><h3>${persist?"Browser saving is enabled":"Browser saving is off"}</h3><p>${persist?"A local copy is stored on this browser and website origin. It is not encrypted, not synced between devices and not secured by a login.":"Use a trusted private device if you want to resume automatically. Anyone with access to your browser or scripts running on the same site origin may be able to access local storage."}</p>${persist?button("Turn off browser saving","disable-save","secondary"):button("Enable browser saving","enable-save","")}</div><p class="tiny muted">Avoid entering identifiable details or highly sensitive information, especially if you share a computer or screen. On shared devices, use the programme without saving, export only if appropriate, clear the session, and close the tab. A guided session view is not a secure client-record system.</p><div class="notice warn">If you share this HTML as an ordinary webpage, anyone who has the URL or file may access its content. Noindex is not authentication. Use your existing private member-access or secure hosting arrangement for restricted enrolment.</div></section>
  <section class="panel"><h2>Backup or bring your work back</h2><p>A backup contains your text, check-ins and progress. It is an unencrypted JSON file; save it somewhere private. Import replaces this programme's current record, rather than merging it.</p><div class="toolbar">${button("Export my private backup","export","")}${button("Import a backup","import","secondary")}<input type="file" id="importFile" accept=".json,application/json" hidden></div><p id="importStatus" role="status" class="tiny muted"></p></section><section class="panel"><h2>Print or save as PDF</h2><p>Use the print dialog to choose your printer or Save as PDF. A personal record may include private text. Print a blank programme if you prefer to complete exercises by hand.</p><div class="toolbar">${button("Print blank learning materials","print-blank-all")}${button("Print my programme record","print-all")}</div></section><section class="panel"><h2>Clear the workspace</h2><p>Start fresh for yourself or a different participant. Export any record you need before clearing. Previously exported files or paper records must be deleted or stored separately.</p>${button("Clear all current data","reset","danger")}</section><section class="panel"><h2>Scope and further learning</h2><p>This is an educational programme, not medical advice, psychotherapy or a substitute for qualified assessment or care. Practical general stress-management ideas can be explored further through the <a href="https://tdr.who.int/home/our-work/global-engagement/9789240003927" target="_blank" rel="noopener noreferrer">World Health Organization's Doing What Matters in Times of Stress</a> (2020). The activities adapt Marsha’s original 2024 six-week resources and use general educational self-help strategies. The external source is a supplementary resource, not an endorsement. The design also draws on <a href="https://www.samhsa.gov/mental-health/trauma-violence/trauma-informed-approaches-programs" target="_blank" rel="noopener noreferrer">SAMHSA’s trauma-informed principles</a> and respects clinical boundaries described in <a href="https://www.nice.org.uk/guidance/ng116/chapter/recommendations" target="_blank" rel="noopener noreferrer">NICE PTSD guidance</a>. No trauma processing, diagnosis, clinical screening or treatment is provided. The programme has not been clinically validated.</p><p>If you are experiencing immediate danger or cannot keep yourself safe, contact emergency services in your location. Seek qualified professional support for persistent, significant or worsening distress.</p></section>`;
 }
+/* Creative practice and original, participant-operated art, movement and sound tools.
+   No external media, no autoplay, no imitation of a commercial dance game. */
+const creativeKey="w3.creative.";
+const creativeTeaching="Sometimes, we are not sad. We are bored. Sometimes, we are both. Learning to recognise the difference helps us consider whether we need rest, connection, meaningful engagement or support. Boredom does not explain every sadness. Creative activity can give our attention somewhere meaningful to go, provide enjoyment and help us discover interests and abilities. We can enjoy our own company and discover what we are good at, even when we have no one else to share it with. Losing ourselves in an activity for a while can be restorative when we miss someone, but a hobby is not a substitute for attending to grief, unmet needs or a situation that requires a decision or support. Make space for both enjoyment and reflection.";
+const creativeActivities=[
+ ["garden","Grow something","Plant, nurture and notice growth."],
+ ["drawing","Draw freely","Explore marks, colours and expression."],
+ ["movement","Move to a rhythm","Follow original, gentle movement cues."],
+ ["music","Make your own music","Play notes and construct a rhythm."]
+];
+const creativeQuestions=[
+ ["before","Before I begin, what am I noticing?"],
+ ["after","After the activity, what do I notice?"],
+ ["discover","What did I enjoy, or discover about myself?"],
+ ["unresolved","What remains when I stop being busy? What needs attention, support or a decision?"],
+ ["plan","What will I make time for this week, even if I do it alone?"]
+];
+const creativeStates=["Bored or under-stimulated","Missing someone or feeling lonely","Sad or unsettled","Tired or needing rest","Curious or interested","Steady or content","Something else / not sure"];
+const creativeAfter=["More settled","More energised or engaged","Genuinely enjoyed the activity","Much the same","More tired or uncomfortable","Something else / not sure"];
+const creativeColours=[["Forest","#315c4c"],["Ocean","#2d7890"],["Gold","#c59a4c"],["Terracotta","#b65f48"],["Plum","#765270"],["Ink","#273634"],["Paper","#fcfaf3"]];
+const creativePlants=["Herb","Leafy plant","Flowering plant"];
+const creativeTones=[["C",261.626],["D",293.665],["E",329.628],["G",391.995],["A",440]];
+const creativeTracks=["Low drum","Wood tap","Shaker","Soft chime"];
+let creativeAudio=null,creativeNodes=new Set(),creativeBeatTimer=null,creativeBeat=0,creativeDanceTimer=null,creativeDanceOffbeat=null,creativeDanceFrame=0,creativeDanceState=null;
+let creativeDraw=null,creativeStroke=null,creativeCursor={x:360,y:210},creativeTempo=96;
+function activeCreative(){const chosen=val(creativeKey+"selected","garden");return creativeActivities.some(a=>a[0]===chosen)?chosen:"garden";}
+function creativeField(k,label,placeholder){return field(creativeKey+k,label,placeholder);}
+function creativeStudioHTML(){
+ const current=activeCreative(),standalone=page==="creative";
+ return `<section class="creative-hero">${listenHeading("h2","Find something you love",creativeTeaching)}<p>${esc(creativeTeaching)}</p><p><strong>Explore for pleasure, not performance.</strong> Try one activity now. You can return to the others whenever you want.</p></section>
+ <div class="creative-choices" role="group" aria-label="Choose a creative activity">${creativeActivities.map(([key,title,desc])=>`<button type="button" class="creative-choice" data-action="creative-select" data-creative="${key}" aria-pressed="${key===current}"><canvas width="240" height="80" data-creative-preview="${key}" aria-hidden="true"></canvas><strong>${esc(title)}</strong><span>${esc(desc)}</span></button>`).join("")}</div>
+ <section class="panel creative-activity" id="creativeActivity">${creativeActivityHTML(current)}</section>
+ <section class="panel creative-reflection">${listenHeading("h2","What did you discover?",creativeQuestions.map(x=>x[1]).join(" "))}<p>Notice your experience without grading it. Enjoyment, curiosity, frustration, boredom and no change are all useful information.</p>
+ <div class="two-fields"><div>${select(creativeKey+"before",creativeQuestions[0][1],["",...creativeStates])}</div><div>${select(creativeKey+"after",creativeQuestions[1][1],["",...creativeAfter])}</div></div>
+ ${creativeQuestions.slice(2).map(([key,label])=>creativeField(key,label,"A few words or a private reflection…")).join("")}
+ <div class="toolbar">${button("Print my reflection","print-creative","secondary small")}${button("Print blank reflection","print-creative-blank","secondary small")}${standalone?button("Return to Week 3","open-creative","secondary small"):""}</div>
+ </section>`;
+}
+function creativePage(){return header("Week 3 · Regulation & recovery","Creative studio","Make space for curiosity, pleasure and meaningful engagement.")+creativeStudioHTML();}
+function creativeActivityHTML(k){
+ const garden=creativePlants.includes(val(creativeKey+"plant"))?val(creativeKey+"plant"):"Herb";
+ const step=Math.min(3,Math.max(0,parseInt(val(creativeKey+"growth","0"),10)||0));
+ if(k==="garden")return `${listenHeading("h2","Grow something","Choose a plant, then explore the stages of planting, caring and observing growth. This is a simple simulation. Real plants grow at different rates in the conditions they need.")}<p class="creative-instruction">Give yourself something to nurture. Start here, then consider a real seed, cutting or small plant if you have the space and resources.</p><div class="creative-split"><canvas id="creativeGarden" class="creative-picture" width="640" height="430" role="img" aria-label="Your virtual plant, stage ${step} of 3"></canvas><div><label class="field" for="creativePlant">Choose something to grow</label><select id="creativePlant">${creativePlants.map(p=>`<option ${p===garden?"selected":""}>${p}</option>`).join("")}</select><div class="creative-step" id="creativeGardenNote" role="status"></div><div class="toolbar">${button("Plant a seed","creative-grow","")}${button("Start a new plant","creative-garden-reset","secondary")}</div><p class="tiny muted">A simplified simulation, not a real plant-care schedule. Check the light, water and soil needs of a real plant before caring for it.</p>${creativeField("gardenplan","A real plant or growing project I could try","A seed, cutting, kitchen herb, container or garden…")}</div></div>`;
+ if(k==="drawing")return `${listenHeading("h2","Draw freely","Make a mark. Draw whatever comes to mind, a pattern, an object, an abstract shape or a colour arrangement. There is no right answer and you do not need to draw well.")}<p>Use a finger, mouse or trackpad. With a keyboard, focus the canvas, move using arrow keys and press Enter or Space to place a mark.</p><div class="creative-split"><div><div class="creative-art-frame"><canvas id="creativeCanvas" width="720" height="420" tabindex="0" aria-label="Drawing canvas. Drag to draw, or use arrow keys and Enter or Space to place marks."></canvas><span class="creative-cursor" id="creativeCursor" aria-hidden="true"></span></div><p class="creative-status" id="creativeDrawStatus" role="status">Make your first mark.</p></div><div><label class="field">Choose a colour</label><div class="creative-swatches" role="group" aria-label="Drawing colours">${creativeColours.map(([n,c],i)=>`<button type="button" class="creative-swatch" data-action="creative-colour" data-colour="${i}" style="background:${c}" aria-label="${n}" aria-pressed="${i===0}"></button>`).join("")}</div><label for="creativeBrush" class="field">Brush width</label><select id="creativeBrush"><option value="3">Fine</option><option value="8" selected>Medium</option><option value="18">Broad</option></select><div class="toolbar" style="margin-top:1rem">${button("Undo","creative-undo","secondary small")}${button("Clear","creative-art-clear","secondary small")}${button("Save drawing","creative-art-download","secondary small")}</div><p class="tiny muted">Your marks stay in the workbook record only if browser saving is enabled. Save a PNG if you want a copy to keep.</p>${creativeField("drawingidea","Something I would like to draw again","A subject, colour, texture or feeling…")}</div></div>`;
+ if(k==="movement")return `${listenHeading("h2","Move to a rhythm","Try an original sequence of gentle movements. Follow one cue at a time, or adapt it in a seated position. You can move at your own pace, with your own music, or in silence.")}<p>Make room around you. Choose a seated or standing version that feels comfortable. Stop if you experience pain, dizziness or discomfort. It is not a workout or a performance test.</p><div class="creative-split"><div><canvas id="creativeDancer" class="creative-picture" width="640" height="430" role="img" aria-label="An original illustrated movement guide"></canvas><div class="creative-cue" id="creativeDanceCue" aria-live="polite"><strong>Find your own rhythm</strong><p>Follow the figure when you are ready.</p></div><div class="creative-count" aria-hidden="true">${Array.from({length:8},()=>"<span></span>").join("")}</div></div><div><label class="field" for="creativeDanceMode">Choose how to move</label><select id="creativeDanceMode"><option value="standing">Standing · gentle movement</option><option value="seated">Seated · upper body</option></select><label class="field" for="creativeDanceSound">Choose your sound</label><select id="creativeDanceSound"><option value="silent">In silence</option><option value="tick">Quiet timing cue</option><option value="mine" ${creativePattern().some(Boolean)?"":"disabled"}>Move to my own rhythm</option></select><p class="tiny muted">Build a rhythm in Make your own music to unlock moving to your own creation.</p><div class="toolbar">${button("Begin movement","creative-dance-start","")}${button("Stop","creative-dance-stop","secondary","disabled")}</div><p class="tiny muted">About 32 seconds. Follow the 8-count cues or adapt them. No scores or comparison; audio begins only when you choose it.</p>${creativeField("movementidea","What kind of movement would I enjoy in real life?","Dance, stretching, walking, seated movement…")}</div></div>`;
+ return `${listenHeading("h2","Make your own music","Play the note pads and listen to the different sounds. Create your own rhythm by selecting beats in the grid, then press Play to hear what you made. You can change it at any time.")}<p>Make sound for the pleasure of it. There is no correct rhythm and no musical experience is required.</p><div class="creative-split"><div><h3>Build a rhythm</h3><div id="creativeSequencer">${creativeSequencerHTML()}</div><div class="creative-audio-label"><label for="creativeTempo">Tempo</label><input id="creativeTempo" type="range" min="60" max="140" step="4" value="${Math.max(60,Math.min(140,Number(val(creativeKey+"tempo",96))||96))}"><output id="creativeTempoOut">${Math.max(60,Math.min(140,Number(val(creativeKey+"tempo",96))||96))} bpm</output></div><div class="toolbar">${button("Play my rhythm","creative-beat-start","")}${button("Stop","creative-beat-stop","secondary","disabled")}${button("Clear rhythm","creative-beat-clear","secondary small")}</div><p class="creative-status" id="creativeMusicStatus" role="status">Select beats to build a pattern.</p></div><div><h3>Play a note</h3><div class="creative-note-keys" role="group" aria-label="Playable musical notes">${creativeTones.map(([n,hz],i)=>`<button type="button" data-action="creative-note" data-note="${i}" aria-label="Play note ${n}">${n}</button>`).join("")}</div><p class="tiny muted">The notes and percussion are device-generated tones. Sound starts only when you ask for it, and stops when you leave this activity.</p>${creativeField("musicidea","What sounds, instruments or musical activities interest me?","An instrument, sound, singing, rhythm or melody…")}</div></div>`;
+}
+function creativePattern(){
+ const raw=String(val(creativeKey+"rhythm",""));return Array.from({length:32},(_,i)=>raw[i]==="1");
+}
+function creativeSequencerHTML(){
+ const pat=creativePattern();
+ return `<div class="creative-seq" role="group" aria-label="Four sounds and eight rhythm steps"><span></span>${Array.from({length:8},(_,i)=>`<span class="creative-beat" data-creative-column="${i}">${i+1}</span>`).join("")}${creativeTracks.map((name,r)=>`<span class="creative-seq-label">${name}</span>${Array.from({length:8},(_,i)=>`<button type="button" data-action="creative-beat-cell" data-track="${r}" data-step="${i}" data-creative-column="${i}" aria-label="${name}, beat ${i+1}" aria-pressed="${pat[r*8+i]}">${pat[r*8+i]?"●":"·"}</button>`).join("")}`).join("")}</div>`;
+}
+function saveCreativePattern(p){set(creativeKey+"rhythm",p.map(x=>x?"1":"0").join(""));}
+function creativeContext(){
+ try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;if(!creativeAudio||creativeAudio.state==="closed")creativeAudio=new C();if(creativeAudio.state==="suspended")creativeAudio.resume().catch(()=>{});return creativeAudio;}catch(e){return null;}
+}
+function creativeSound(kind,frequency){
+ const ctx=creativeContext();if(!ctx)return false;
+ try{
+ const t=ctx.currentTime;
+ if(kind==="shaker"){
+ const length=Math.max(1,Math.floor(ctx.sampleRate*.08)),buffer=ctx.createBuffer(1,length,ctx.sampleRate),samples=buffer.getChannelData(0);
+ for(let i=0;i<length;i++)samples[i]=(Math.random()*2-1)*(1-i/length);
+ const noise=ctx.createBufferSource(),filter=ctx.createBiquadFilter(),g=ctx.createGain();noise.buffer=buffer;filter.type="highpass";filter.frequency.value=1800;g.gain.setValueAtTime(.055,t);g.gain.exponentialRampToValueAtTime(.0001,t+.08);noise.connect(filter);filter.connect(g);g.connect(ctx.destination);
+ creativeNodes.add(noise);noise.onended=()=>{creativeNodes.delete(noise);try{noise.disconnect();filter.disconnect();g.disconnect()}catch(e){}};noise.start(t);noise.stop(t+.085);return true;
+ }
+ const osc=ctx.createOscillator(),gain=ctx.createGain(),dur=kind==="drum"?.22:kind==="shaker"?.07:kind==="wood"?.10:kind==="tick"?.045:.38;
+ let hz=frequency||({drum:125,wood:590,shaker:4400,tick:850,chime:659.255}[kind]||440);
+ osc.type=kind==="wood"?"triangle":kind==="shaker"?"square":kind==="chime"?"sine":kind==="drum"?"sine":"sine";
+ osc.frequency.setValueAtTime(hz,t);
+ if(kind==="drum")osc.frequency.exponentialRampToValueAtTime(48,t+dur);
+ if(kind==="wood")osc.frequency.exponentialRampToValueAtTime(285,t+dur);
+ const vol=kind==="drum"?.18:kind==="shaker"?.018:kind==="tick"?.04:kind==="wood"?.07:.095;
+ gain.gain.setValueAtTime(.0001,t);gain.gain.exponentialRampToValueAtTime(vol,t+.008);gain.gain.exponentialRampToValueAtTime(.0001,t+dur);osc.connect(gain);gain.connect(ctx.destination);
+ creativeNodes.add(osc);osc.onended=()=>{creativeNodes.delete(osc);try{osc.disconnect();gain.disconnect()}catch(e){}};
+ osc.start(t);osc.stop(t+dur+.015);return true;
+ }catch(e){return false}
+}
+function stopCreativeSound(){
+ creativeNodes.forEach(n=>{try{n.stop();n.disconnect()}catch(e){}});creativeNodes.clear();
+}
+function updateCreativePlayhead(step){
+ $$("[data-creative-column]").forEach(x=>x.classList.toggle("creative-playing-col",Number(x.dataset.creativeColumn)===step));
+}
+function stopCreativeBeat(){
+ if(creativeBeatTimer!==null){clearTimeout(creativeBeatTimer);creativeBeatTimer=null;}
+ stopCreativeSound();updateCreativePlayhead(-1);
+ const start=$('[data-action="creative-beat-start"]'),stop=$('[data-action="creative-beat-stop"]');if(start)start.disabled=false;if(stop)stop.disabled=true;
+}
+function startCreativeBeat(){
+ stopCreativeBeat();if(!creativePattern().some(Boolean)){const x=$("#creativeMusicStatus");if(x)x.textContent="Choose at least one beat first.";return;}
+ stopReading();const ctx=creativeContext();if(!ctx){$("#creativeMusicStatus").textContent="Sound is unavailable in this browser. You can still build a rhythm.";return;}
+ creativeBeat=0;$('[data-action="creative-beat-start"]').disabled=true;$('[data-action="creative-beat-stop"]').disabled=false;$("#creativeMusicStatus").textContent="Playing your rhythm.";
+ const tick=()=>{if(!$("#creativeSequencer")){stopCreativeBeat();return;}let p=creativePattern();updateCreativePlayhead(creativeBeat);["drum","wood","shaker","chime"].forEach((sound,row)=>{if(p[row*8+creativeBeat])creativeSound(sound)});creativeBeat=(creativeBeat+1)%8;creativeTempo=Math.max(60,Math.min(140,Number($("#creativeTempo")?.value)||96));creativeBeatTimer=setTimeout(tick,60000/creativeTempo/2);};tick();
+}
+function creativeGardenDraw(canvas,plant,stage,preview=false){
+ if(!canvas)return;const ctx=canvas.getContext("2d");if(!ctx)return;
+ const w=canvas.width,h=canvas.height;ctx.clearRect(0,0,w,h);ctx.save();ctx.scale(w/640,h/430);ctx.fillStyle="#f1ede1";ctx.fillRect(0,0,640,430);
+ ctx.fillStyle="#e1ddcf";ctx.fillRect(0,350,640,80);ctx.fillStyle="#d3cbb5";ctx.beginPath();ctx.ellipse(320,365,155,18,0,0,Math.PI*2);ctx.fill();
+ ctx.fillStyle="#b57953";ctx.beginPath();ctx.moveTo(218,260);ctx.lineTo(422,260);ctx.lineTo(392,365);ctx.quadraticCurveTo(320,385,248,365);ctx.closePath();ctx.fill();ctx.fillStyle="#a66746";ctx.fillRect(208,254,224,19);
+ ctx.fillStyle="#715643";ctx.beginPath();ctx.ellipse(320,253,106,17,0,0,Math.PI*2);ctx.fill();
+ if(stage===1){ctx.fillStyle="#d5af65";ctx.beginPath();ctx.ellipse(320,248,8,4,-.5,0,Math.PI*2);ctx.fill();}
+ if(stage>=2){
+ ctx.lineWidth=7;ctx.lineCap="round";ctx.strokeStyle="#446c4d";ctx.beginPath();ctx.moveTo(320,253);ctx.quadraticCurveTo(305,211,325,stage===3?91:175);ctx.stroke();
+ const leaf=(x,y,rot,s,c)=>{ctx.save();ctx.translate(x,y);ctx.rotate(rot);ctx.scale(s,s);ctx.fillStyle=c;ctx.beginPath();ctx.moveTo(0,0);ctx.bezierCurveTo(-65,-65,-115,-15,-98,7);ctx.bezierCurveTo(-75,32,-33,30,0,0);ctx.fill();ctx.restore();};
+ leaf(318,200,.3,.67,"#54845d");leaf(323,185,2.8,.72,"#6a9360");
+ if(stage===3){
+ leaf(321,160,.35,1.02,"#37674d");leaf(324,143,2.85,1,"#5a8458");leaf(325,111,.65,.73,"#73965e");leaf(324,115,2.45,.76,"#436c4c");
+ if(plant==="Flowering plant"){for(let i=0;i<6;i++){let a=i*Math.PI/3;ctx.fillStyle="#b86e73";ctx.beginPath();ctx.ellipse(325+Math.cos(a)*22,83+Math.sin(a)*22,15,13,a,0,Math.PI*2);ctx.fill();}ctx.fillStyle="#d8ad56";ctx.beginPath();ctx.arc(325,83,10,0,Math.PI*2);ctx.fill();}
+ if(plant==="Herb"){leaf(325,89,1.45,.48,"#6d965f");leaf(326,93,2.4,.48,"#4d7750");}
+ }
+ }
+ ctx.restore();
+}
+function updateCreativeGarden(){
+ const plant=creativePlants.includes(val(creativeKey+"plant"))?val(creativeKey+"plant"):"Herb",stage=Math.min(3,Math.max(0,parseInt(val(creativeKey+"growth","0"),10)||0));
+ creativeGardenDraw($("#creativeGarden"),plant,stage);
+ const note=$("#creativeGardenNote"),b=$('[data-action="creative-grow"]'),pic=$("#creativeGarden");
+ const steps=[
+ ["Begin with a seed","Plant a seed in your virtual pot.","Plant a seed"],
+ ["Give it care","Check that it has suitable light, moisture and growing conditions.","Nurture the seed"],
+ ["Notice the seedling","Take a moment to notice growth rather than rush it.","Observe growth"],
+ ["Look what you nurtured","Growth takes time, care and suitable conditions. Think about what you might enjoy growing in real life.","Plant is growing"]
+ ];
+ if(note)note.innerHTML="<strong>"+steps[stage][0]+"</strong><br>"+steps[stage][1];if(b){b.textContent=steps[stage][2];b.disabled=stage===3;}if(pic)pic.setAttribute("aria-label","Virtual "+plant.toLowerCase()+", "+steps[stage][0]);
+}
+// Drawing state uses small, validated vector strokes; no embedded photographs or external upload.
+function creativeArtData(){
+ try{const raw=JSON.parse(val(creativeKey+"art","[]"));if(!Array.isArray(raw))return [];return raw.slice(0,100).filter(s=>Array.isArray(s)&&s.length===3&&Number.isInteger(s[0])&&s[0]>=0&&s[0]<creativeColours.length&&[3,8,18].includes(s[1])&&Array.isArray(s[2])&&s[2].length>=1&&s[2].length<=1500&&s[2].every(p=>Array.isArray(p)&&p.length===2&&Number.isInteger(p[0])&&Number.isInteger(p[1])&&p[0]>=0&&p[0]<=720&&p[1]>=0&&p[1]<=420));}catch(e){return []}
+}
+let creativeColour=0;
+function renderCreativeArt(){
+ const c=$("#creativeCanvas");if(!c)return;const ctx=c.getContext("2d");if(!ctx)return;ctx.clearRect(0,0,c.width,c.height);ctx.fillStyle="#fcfaf3";ctx.fillRect(0,0,c.width,c.height);ctx.lineCap="round";ctx.lineJoin="round";
+ const strokes=(creativeDraw||creativeArtData()).concat(creativeStroke?[creativeStroke]:[]);
+ for(const [colour,width,pts] of strokes){
+  ctx.strokeStyle=creativeColours[colour][1];ctx.fillStyle=ctx.strokeStyle;ctx.lineWidth=width;ctx.beginPath();ctx.moveTo(pts[0][0],pts[0][1]);for(let i=1;i<pts.length;i++)ctx.lineTo(pts[i][0],pts[i][1]);
+  if(pts.length>1)ctx.stroke();else{ctx.beginPath();ctx.arc(pts[0][0],pts[0][1],width/2,0,Math.PI*2);ctx.fill();}
+ }
+ const cursor=$("#creativeCursor");if(cursor){cursor.style.left=creativeCursor.x/720*100+"%";cursor.style.top=creativeCursor.y/420*100+"%";}
+}
+function creativeArtStatus(msg){const el=$("#creativeDrawStatus");if(el)el.textContent=msg||"";}
+function saveCreativeArt(strokes){
+ const raw=JSON.stringify(strokes);if(raw.length>11500||strokes.length>100){creativeArtStatus("The drawing is full. Save a PNG or undo a mark before continuing.");return false;}creativeDraw=strokes;set(creativeKey+"art",raw);return true;
+}
+function creativeBrush(){return [3,8,18].includes(Number($("#creativeBrush")?.value))?Number($("#creativeBrush").value):8;}
+function initCreativeDrawing(){
+ const c=$("#creativeCanvas");if(!c)return;creativeDraw=creativeArtData();creativeStroke=null;creativeColour=0;creativeCursor={x:360,y:210};renderCreativeArt();
+ const point=e=>{const r=c.getBoundingClientRect();return [Math.round(Math.max(0,Math.min(720,(e.clientX-r.left)*720/r.width))),Math.round(Math.max(0,Math.min(420,(e.clientY-r.top)*420/r.height)))];};
+ c.addEventListener("pointerdown",e=>{if(e.button!==0&&e.pointerType!=="touch")return;e.preventDefault();try{c.setPointerCapture(e.pointerId)}catch(err){};creativeStroke=[creativeColour,creativeBrush(),[point(e)]];renderCreativeArt();});
+ c.addEventListener("pointermove",e=>{if(!creativeStroke)return;const p=point(e),last=creativeStroke[2].at(-1);if(Math.hypot(p[0]-last[0],p[1]-last[1])<3)return;if(JSON.stringify(creativeDraw.concat([creativeStroke])).length<11300&&creativeStroke[2].length<1500){creativeStroke[2].push(p);renderCreativeArt();}});
+ const end=()=>{if(!creativeStroke)return;const candidate=creativeDraw.concat([creativeStroke]);creativeStroke=null;if(saveCreativeArt(candidate))creativeArtStatus("Mark added.");renderCreativeArt();};
+ c.addEventListener("pointerup",end);c.addEventListener("pointercancel",end);c.addEventListener("lostpointercapture",end);
+ c.addEventListener("keydown",e=>{const step=e.shiftKey?32:12;let x=creativeCursor.x,y=creativeCursor.y;if(e.key==="ArrowLeft")x-=step;else if(e.key==="ArrowRight")x+=step;else if(e.key==="ArrowUp")y-=step;else if(e.key==="ArrowDown")y+=step;else if(e.key==="Enter"||e.key===" "){e.preventDefault();if(saveCreativeArt(creativeDraw.concat([[creativeColour,creativeBrush(),[[x,y]]]])))creativeArtStatus("Mark added.");renderCreativeArt();return;}else return;e.preventDefault();creativeCursor={x:Math.max(0,Math.min(720,x)),y:Math.max(0,Math.min(420,y))};renderCreativeArt();});
+ if(creativeDraw.length)creativeArtStatus("Your drawing is ready to continue.");
+}
+function downloadCreativeDrawing(){
+ const c=$("#creativeCanvas");if(!c)return;c.toBlob(blob=>{if(!blob){creativeArtStatus("The PNG could not be created in this browser.");return;}const link=document.createElement("a"),url=URL.createObjectURL(blob);link.href=url;link.download="The Great Reset - My Creative Drawing.png";document.body.appendChild(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);},"image/png");
+}
+// Original illustrated figure with clear, changing pose cues. No pre-existing choreography or characters.
+const creativeMoves=[
+ ["Sway side to side","Shift your weight gently from one side to the other.","Move your shoulders gently from side to side."],
+ ["Open and gather","Open your arms comfortably, then bring them back towards you.","Open your arms comfortably, then bring them back towards you."],
+ ["Step and tap","Step to one side and tap the other foot. Alternate sides.","Tap each foot in turn, or just tap your hands."],
+ ["Reach and release","Reach one arm upwards only as far as feels comfortable, then the other.","Reach one arm comfortably upwards or forwards, then the other."],
+ ["Shoulder groove","Let your shoulders respond to the rhythm. Keep the movement easy.","Move your shoulders in a comfortable rhythm."],
+ ["Your own movement","Repeat a movement you enjoyed, or make up your own.","Repeat an upper-body movement you enjoyed, or imagine your own."]
+];
+function drawCreativeDancer(canvas,phase=0,beat=0,seated=false){
+ if(!canvas)return;const c=canvas.getContext("2d");if(!c)return;const w=canvas.width,h=canvas.height;c.clearRect(0,0,w,h);c.save();c.scale(w/640,h/430);
+ c.fillStyle="#eae8db";c.fillRect(0,0,640,430);c.fillStyle="#d2dbc9";c.beginPath();c.arc(320,202,153,0,Math.PI*2);c.fill();
+ c.strokeStyle="#b1c1ae";c.lineWidth=2;c.beginPath();c.arc(320,202,178,0,Math.PI*2);c.stroke();c.fillStyle="#d7d5c7";c.beginPath();c.ellipse(320,385,135,14,0,0,Math.PI*2);c.fill();
+ const wave=Math.sin(beat*Math.PI),alt=Math.cos(beat*Math.PI),sway=seated?wave*8:wave*(phase===0?29:phase===2?24:9);
+ const hip=[320+sway,seated?258:248],shoulder=[320+sway*.9,hip[1]-94],head=[shoulder[0],shoulder[1]-49];
+ const arm=(a,b,end)=>{c.strokeStyle="#a66d4d";c.lineWidth=15;c.lineCap="round";c.lineJoin="round";c.beginPath();c.moveTo(...a);c.lineTo(...b);c.lineTo(...end);c.stroke();};
+ const limb=(points,width,colour)=>{c.strokeStyle=colour;c.lineWidth=width;c.lineCap="round";c.lineJoin="round";c.beginPath();c.moveTo(...points[0]);points.slice(1).forEach(p=>c.lineTo(...p));c.stroke();};
+ if(seated){c.fillStyle="#aa8b5c";c.fillRect(268,265,104,13);c.fillRect(278,277,8,106);c.fillRect(354,277,8,106);c.fillRect(359,175,8,93);}
+ let la=[shoulder[0]-30,shoulder[1]+10],ra=[shoulder[0]+30,shoulder[1]+10],le,re,lh,rh;
+ if(phase===1){const extent=45+45*(.5+.5*wave);le=[la[0]-extent*.6,la[1]+6];re=[ra[0]+extent*.6,ra[1]+6];lh=[le[0]-extent*.45,le[1]-25];rh=[re[0]+extent*.45,re[1]-25];}
+ else if(phase===3){const lr=(1+alt)/2,rr=1-lr;le=[la[0]-36,la[1]+36-76*lr];re=[ra[0]+36,ra[1]+36-76*rr];lh=[le[0]-16,le[1]+34-83*lr];rh=[re[0]+16,re[1]+34-83*rr];}
+ else{le=[la[0]-42,la[1]+30+wave*17];re=[ra[0]+42,ra[1]+30-wave*17];lh=[le[0]+(phase===4?20:-15),le[1]+36];rh=[re[0]+(phase===4?-20:15),re[1]+36];}
+ arm(la,le,lh);arm(ra,re,rh);
+ if(seated){limb([[hip[0]-23,hip[1]],[hip[0]-62,291],[hip[0]-60,365]],22,"#30483f");limb([[hip[0]+23,hip[1]],[hip[0]+62,291],[hip[0]+60,365]],22,"#30483f");}
+ else{
+ const step=phase===2?Math.sin(beat*Math.PI/2):0,leftFoot=320-49-46*Math.max(0,-step),rightFoot=320+49+46*Math.max(0,step);
+ const tapLift=phase===2?12*Math.abs(wave):0;
+ limb([[hip[0]-23,hip[1]],[hip[0]-32+(leftFoot-271)*.42,309],[leftFoot,374-(step>0?tapLift:0)]],24,"#30483f");
+ limb([[hip[0]+23,hip[1]],[hip[0]+32+(rightFoot-369)*.42,309],[rightFoot,374-(step<0?tapLift:0)]],24,"#30483f");
+ }
+ c.fillStyle="#26594d";c.beginPath();c.moveTo(shoulder[0]-35,shoulder[1]-5);c.quadraticCurveTo(shoulder[0],shoulder[1]-16,shoulder[0]+35,shoulder[1]-5);c.lineTo(hip[0]+29,hip[1]+10);c.quadraticCurveTo(hip[0],hip[1]+23,hip[0]-29,hip[1]+10);c.closePath();c.fill();
+ c.fillStyle="#bc8e55";c.fillRect(hip[0]-29,hip[1]+1,58,7);c.fillStyle="#a66d4d";c.fillRect(head[0]-8,head[1]+21,16,29);
+ c.fillStyle="#a66d4d";c.beginPath();c.ellipse(head[0],head[1],25,30,0,0,Math.PI*2);c.fill();c.fillStyle="#283b32";c.beginPath();c.arc(head[0],head[1]-11,26,Math.PI,Math.PI*2);c.lineTo(head[0]+24,head[1]+2);c.quadraticCurveTo(head[0],head[1]-8,head[0]-24,head[1]+2);c.closePath();c.fill();
+ c.fillStyle="#263831";c.beginPath();c.ellipse(head[0]-11,head[1]+4,2,2.6,0,0,Math.PI*2);c.ellipse(head[0]+11,head[1]+4,2,2.6,0,0,Math.PI*2);c.fill();c.strokeStyle="#713f39";c.lineWidth=2;c.beginPath();c.arc(head[0],head[1]+12,7,.2,Math.PI-.2);c.stroke();
+ c.restore();
+}
+function stopCreativeDance(finished=false){
+ if(creativeDanceTimer!==null){clearTimeout(creativeDanceTimer);creativeDanceTimer=null;}if(creativeDanceOffbeat!==null){clearTimeout(creativeDanceOffbeat);creativeDanceOffbeat=null;}if(creativeDanceFrame){window.cancelAnimationFrame?.(creativeDanceFrame);creativeDanceFrame=0;}creativeDanceState=null;stopCreativeSound();
+ const b=$('[data-action="creative-dance-start"]'),s=$('[data-action="creative-dance-stop"]');if(b)b.disabled=false;if(s)s.disabled=true;
+ const cue=$("#creativeDanceCue");if(cue)cue.innerHTML=finished?"<strong>Movement complete</strong><p>What felt good? Take a moment to notice how you feel.</p>":"<strong>Find your own rhythm</strong><p>Follow the figure when you are ready.</p>";
+ $$(".creative-count span").forEach(x=>x.classList.remove("on"));drawCreativeDancer($("#creativeDancer"),0,0,$("#creativeDanceMode")?.value==="seated");
+}
+function startCreativeDance(){
+ stopCreativeDance();stopReading();const canvas=$("#creativeDancer");if(!canvas)return;const seated=$("#creativeDanceMode").value==="seated",sound=$("#creativeDanceSound").value,pattern=creativePattern();
+ if(sound!=="silent"&&!creativeContext()){const cue=$("#creativeDanceCue");if(cue)cue.innerHTML="<strong>Sound unavailable</strong><p>You can still follow the visual cues.</p>";}const ms=60000/90,blocks=creativeMoves.length,total=blocks*8,reduce=window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;let beat=0;
+ $('[data-action="creative-dance-start"]').disabled=true;$('[data-action="creative-dance-stop"]').disabled=false;creativeDanceState={phase:0,beat:0,time:performance.now(),seated};
+ const cycle=()=>{if(!$("#creativeDancer")){stopCreativeDance();return;}if(beat>=total){stopCreativeDance(true);return;}const phase=Math.floor(beat/8),idx=beat%8;creativeDanceState={phase,beat:idx,time:performance.now(),seated};
+ if(idx===0){const m=creativeMoves[phase];$("#creativeDanceCue").innerHTML="<strong>"+esc(m[0])+"</strong><p>"+esc(m[seated?2:1])+"</p>";}
+ $$(".creative-count span").forEach((e,i)=>e.classList.toggle("on",i<=idx));if(sound==="tick")creativeSound("tick");
+ if(sound==="mine"&&pattern.some(Boolean)){
+ const playStep=i=>["drum","wood","shaker","chime"].forEach((kind,r)=>{if(pattern[r*8+i])creativeSound(kind)});
+ const i=(beat*2)%8;playStep(i);creativeDanceOffbeat=setTimeout(()=>{creativeDanceOffbeat=null;if(creativeDanceState)playStep(i+1)},ms/2);
+ }
+ if(reduce)drawCreativeDancer(canvas,phase,idx+.35,seated);beat++;creativeDanceTimer=setTimeout(cycle,ms);};
+ cycle();
+ if(!reduce&&window.requestAnimationFrame){const motion=now=>{if(!creativeDanceState)return;const d=creativeDanceState;drawCreativeDancer(canvas,d.phase,d.beat+Math.max(0,Math.min(1,(now-d.time)/ms)),d.seated);creativeDanceFrame=window.requestAnimationFrame(motion);};creativeDanceFrame=window.requestAnimationFrame(motion);}
+}
+function drawCreativePreview(c){
+ const k=c.dataset.creativePreview;if(k==="garden"||k==="movement"){
+  const art=document.createElement("canvas");art.width=640;art.height=430;
+  if(k==="garden")creativeGardenDraw(art,"Leafy plant",3,true);else drawCreativeDancer(art,1,.7,false);
+  const ctx=c.getContext("2d");if(ctx){ctx.fillStyle="#eae8db";ctx.fillRect(0,0,c.width,c.height);const dw=c.height*640/430;ctx.drawImage(art,(c.width-dw)/2,0,dw,c.height);}return;
+ }
+ const ctx=c.getContext("2d");if(!ctx)return;const w=c.width,h=c.height;ctx.clearRect(0,0,w,h);ctx.save();ctx.scale(w/240,h/80);ctx.fillStyle="#e9ece2";ctx.fillRect(0,0,240,80);
+ if(k==="drawing"){ctx.lineCap="round";ctx.lineWidth=11;["#466f5d","#b88f50","#a96553"].forEach((col,i)=>{ctx.strokeStyle=col;ctx.beginPath();ctx.moveTo(27+i*54,55);ctx.bezierCurveTo(45+i*54,8,68+i*54,11,78+i*54,50);ctx.stroke();});}
+ else{for(let i=0;i<8;i++){const y=[33,23,47,17,35,24,44,30][i];ctx.fillStyle=i%3===0?"#ad8d57":"#477264";ctx.fillRect(24+i*25,y,11,63-y);}}
+ ctx.restore();
+}
+function initCreative(){
+ if(!$("#creativeActivity"))return;
+ $$("[data-creative-preview]").forEach(drawCreativePreview);
+ if(activeCreative()==="garden")updateCreativeGarden();
+ if(activeCreative()==="drawing")initCreativeDrawing();
+ if(activeCreative()==="movement")drawCreativeDancer($("#creativeDancer"),0,0,false);
+}
+function stopCreative(){
+ stopCreativeBeat();stopCreativeDance();stopCreativeSound();creativeDraw=null;creativeStroke=null;
+ if(creativeAudio){try{if(creativeAudio.state!=="closed")creativeAudio.close().catch(()=>{});}catch(e){}creativeAudio=null;}
+}
+function creativeAction(a,b){
+ if(a==="creative-select"){const k=b.dataset.creative;if(!creativeActivities.some(x=>x[0]===k))return;stopCreative();stopReading();set(creativeKey+"selected",k);$$("[data-creative]").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.creative===k)));$("#creativeActivity").innerHTML=creativeActivityHTML(k);initCreative();return;}
+ if(a==="creative-grow"){const stage=Number(val(creativeKey+"growth",0))||0;if(stage<3)set(creativeKey+"growth",String(Math.max(0,stage)+1));updateCreativeGarden();}
+ else if(a==="creative-garden-reset"){if(Number(val(creativeKey+"growth",0))>0&&!confirm("Start a new virtual plant? Your written reflections will remain."))return;set(creativeKey+"growth","0");updateCreativeGarden();}
+ else if(a==="creative-colour"){const i=Number(b.dataset.colour);if(i>=0&&i<creativeColours.length){creativeColour=i;$$("[data-colour]").filter(x=>x.dataset.action==="creative-colour").forEach(x=>x.setAttribute("aria-pressed",String(Number(x.dataset.colour)===i)));}}
+ else if(a==="creative-undo"){if(creativeDraw?.length){saveCreativeArt(creativeDraw.slice(0,-1));renderCreativeArt();creativeArtStatus("Last mark removed.");}}
+ else if(a==="creative-art-clear"){if(creativeDraw?.length&&confirm("Clear this drawing? Save a PNG first if you wish to keep it.")){saveCreativeArt([]);renderCreativeArt();creativeArtStatus("Canvas cleared.");}}
+ else if(a==="creative-art-download")downloadCreativeDrawing();
+ else if(a==="creative-dance-start")startCreativeDance();
+ else if(a==="creative-dance-stop")stopCreativeDance();
+ else if(a==="creative-beat-cell"){const r=Number(b.dataset.track),i=Number(b.dataset.step);if(!Number.isInteger(r)||!Number.isInteger(i)||r<0||r>3||i<0||i>7)return;const p=creativePattern();p[r*8+i]=!p[r*8+i];saveCreativePattern(p);b.setAttribute("aria-pressed",String(p[r*8+i]));b.textContent=p[r*8+i]?"●":"·";}
+ else if(a==="creative-beat-start")startCreativeBeat();
+ else if(a==="creative-beat-stop"){stopCreativeBeat();$("#creativeMusicStatus").textContent="Rhythm stopped.";}
+ else if(a==="creative-beat-clear"){if(creativePattern().some(Boolean)&&!confirm("Clear your rhythm? Your written reflections will remain."))return;stopCreativeBeat();saveCreativePattern(Array(32).fill(false));$("#creativeSequencer").innerHTML=creativeSequencerHTML();$("#creativeMusicStatus").textContent="Choose beats to build a new rhythm.";}
+ else if(a==="creative-note"){const i=Number(b.dataset.note);if(!creativeTones[i])return;stopReading();if(!creativeSound("note",creativeTones[i][1]))$("#creativeMusicStatus").textContent="Sound is unavailable in this browser.";else{b.classList.add("pressed");setTimeout(()=>b.classList.remove("pressed"),200);}}
+}
+function pCreative(blank=false){
+ return `<h2>Creative studio · Find something you love</h2><p>${esc(creativeTeaching)}</p><p>Explore planting, drawing, movement or making music. Choose an activity that fits your present capacity and circumstances. No performance or disclosure is expected.</p>${creativeQuestions.map(([k,q])=>pField(creativeKey+k,q,blank)).join("")}${[["gardenplan","A growing project I could try"],["drawingidea","Something I would like to draw again"],["movementidea","Movement I would enjoy"],["musicidea","Sounds or musical activities that interest me"]].map(([k,q])=>pField(creativeKey+k,q,blank)).join("")}`;
+}
+
 function render(focus=false){
- stopReading();clearMotionVideo();
+ stopCreative();stopReading();clearMotionVideo();
  if(pauseClock!==null)stopPause();
  if(page!=="wheel"&&wheelBusy){wheelBusy=false;clearTimeout(wheelTimer);wheelGeneration++;}
  if(state.mode==="guided"&&!guidedPages.includes(page))page="home";
  const m=$("#main");
- if(page==="journey")m.innerHTML=journeyPage();else if(page==="toolkit")m.innerHTML=toolkitPage();else if(page==="checkin")m.innerHTML=header("Personal capacity","Take a moment","Choose a light or continue without checking in.")+signalCard();else if(page==="home")m.innerHTML=home();else if(page.startsWith("week"))m.innerHTML=weekPage(Number(page.slice(4)));else if(page==="wheel")m.innerHTML=wheelPage();else if(page==="pause")m.innerHTML=pausePage();else if(page==="planner")m.innerHTML=plannerPage();else if(page==="history")m.innerHTML=historyPage();else if(page==="baseline")m.innerHTML=baselinePage();else if(page==="completion")m.innerHTML=completionPage();else m.innerHTML=privacyPage();
+ if(page==="journey")m.innerHTML=journeyPage();else if(page==="toolkit")m.innerHTML=toolkitPage();else if(page==="creative")m.innerHTML=creativePage();else if(page==="checkin")m.innerHTML=header("Personal capacity","Take a moment","Choose a light or continue without checking in.")+signalCard();else if(page==="home")m.innerHTML=home();else if(page.startsWith("week"))m.innerHTML=weekPage(Number(page.slice(4)));else if(page==="wheel")m.innerHTML=wheelPage();else if(page==="pause")m.innerHTML=pausePage();else if(page==="planner")m.innerHTML=plannerPage();else if(page==="history")m.innerHTML=historyPage();else if(page==="baseline")m.innerHTML=baselinePage();else if(page==="completion")m.innerHTML=completionPage();else m.innerHTML=privacyPage();
+ initCreative();
  m.insertAdjacentHTML("afterbegin",'<div id="listenLive" class="listen-status" role="status" aria-live="polite"></div>');
  updateNav();commit();if(focus){window.scrollTo(0,0);m.focus({preventScroll:true})}
 }
@@ -1135,10 +1438,10 @@ function pField(k,label,blank=false){
 }
 function pWeek(n,blank=false){
  const w=weeks[n-1],prefix="w"+n;
- return `<section class="print-week"><h1>Week ${n} · ${esc(w.title)}</h1><p>${esc(w.description)}</p><h2>Learning objectives</h2><ul>${w.objectives.map(o=>"<li>"+esc(o)+"</li>").join("")}</ul>${pMotion(n)}<h2>Teaching</h2>${w.lessons.map(([t,p])=>`<h3>${esc(t)}</h3><p>${esc(p)}</p>`).join("")}${n===4?chanceGuideContent(true):""}${n===4?`<h2>Marsha’s perspective: Forgiveness is not reconciliation</h2><p>${esc(forgivenessText)}</p><p>No contact, reconciliation or disclosure is expected. People may define healing differently; choose what is right and safe for you.</p><p>Optional video: https://www.youtube.com/watch?v=fGTYjsTGLd4</p>${pField("w4.forgiveness.reflection","What might moving forward on my own terms mean?",blank)}`:""}<h2>Visual reflection: ${esc(visualData(n).title)}</h2><p>Image: ${esc(visualData(n).alt)} ${esc(visualData(n).intro)}</p><ul>${visualData(n).prompts.map(([label,q])=>"<li><strong>"+esc(label)+":</strong> "+esc(q)+"</li>").join("")}</ul>${pField(prefix+".visual.reflection","My visual reflection",blank)}<h2>Scenario: ${esc(w.scenario.title)}</h2><p>${esc(w.scenario.story)}</p><p><strong>${esc(w.scenario.question)}</strong></p><ol>${w.scenario.choices.map((c,i)=>`<li>${esc(c[0])}</li>`).join("")}</ol>${blank?"<p>My response and reasoning:</p><div class='print-blank'></div>":`<p><strong>Chosen response:</strong> ${val(prefix+".scenario")===""?"—":esc(w.scenario.choices[Number(val(prefix+".scenario"))]?.[0]||"—")}</p><p><strong>Feedback:</strong> ${val(prefix+".scenario")===""?"—":esc(w.scenario.choices[Number(val(prefix+".scenario"))]?.[1]||"—")}</p>`}<h2>Activities</h2>${w.activities.map((a,i)=>`<h3>Activity ${i+1}: ${esc(a.name)}</h3><p>${esc(a.intro)}</p>${a.fields.map((f,j)=>pField(prefix+".a"+i+".f"+j,f,blank)).join("")}`).join("")}${pPracticeResources(n,blank)}<h2>Seven days of practice</h2>${pField(prefix+".start","Start date",blank)}${w.practice.map((p,i)=>`<h3>Day ${i+1}${!blank&&val(prefix+".day"+i+".done")?" · Reviewed":""}</h3><p>${esc(p)}</p>${pField(prefix+".day"+i+".note","What I noticed",blank)}`).join("")}<h2>Weekly review</h2>${w.review.map((q,i)=>pField(prefix+".review"+i,q,blank)).join("")}${pField(prefix+".action","One action I will carry forward",blank)}${pField(prefix+".support","Support or adjustment",blank)}${blank?"<p>□ I have reviewed this week's learning.</p>":`<p><strong>Week reviewed:</strong> ${state.completed[n]?"Yes":"Not marked"}</p>`}</section>`;
+ return `<section class="print-week"><h1>Week ${n} · ${esc(w.title)}</h1><p>${esc(w.description)}</p><h2>Learning objectives</h2><ul>${w.objectives.map(o=>"<li>"+esc(o)+"</li>").join("")}</ul>${pMotion(n)}<h2>Teaching</h2>${w.lessons.map(([t,p])=>`<h3>${esc(t)}</h3><p>${esc(p)}</p>`).join("")}${n===4?chanceGuideContent(true):""}${n===4?`<h2>Marsha’s perspective: Forgiveness is not reconciliation</h2><p>${esc(forgivenessText)}</p><p>No contact, reconciliation or disclosure is expected. People may define healing differently; choose what is right and safe for you.</p><p>Optional video: https://www.youtube.com/watch?v=fGTYjsTGLd4</p>${pField("w4.forgiveness.reflection","What might moving forward on my own terms mean?",blank)}`:""}<h2>Visual reflection: ${esc(visualData(n).title)}</h2><p>Image: ${esc(visualData(n).alt)} ${esc(visualData(n).intro)}</p><ul>${visualData(n).prompts.map(([label,q])=>"<li><strong>"+esc(label)+":</strong> "+esc(q)+"</li>").join("")}</ul>${pField(prefix+".visual.reflection","My visual reflection",blank)}<h2>Scenario: ${esc(w.scenario.title)}</h2><p>${esc(w.scenario.story)}</p><p><strong>${esc(w.scenario.question)}</strong></p><ol>${w.scenario.choices.map((c,i)=>`<li>${esc(c[0])}</li>`).join("")}</ol>${blank?"<p>My response and reasoning:</p><div class='print-blank'></div>":`<p><strong>Chosen response:</strong> ${val(prefix+".scenario")===""?"—":esc(w.scenario.choices[Number(val(prefix+".scenario"))]?.[0]||"—")}</p><p><strong>Feedback:</strong> ${val(prefix+".scenario")===""?"—":esc(w.scenario.choices[Number(val(prefix+".scenario"))]?.[1]||"—")}</p>`}<h2>Activities</h2>${w.activities.map((a,i)=>`<h3>Activity ${i+1}: ${esc(a.name)}</h3><p>${esc(a.intro)}</p>${a.fields.map((f,j)=>pField(prefix+".a"+i+".f"+j,f,blank)).join("")}`).join("")}${pPracticeResources(n,blank)}${n===3?pCreative(blank):""}<h2>Seven days of practice</h2>${pField(prefix+".start","Start date",blank)}${w.practice.map((p,i)=>`<h3>Day ${i+1}${!blank&&val(prefix+".day"+i+".done")?" · Reviewed":""}</h3><p>${esc(p)}</p>${pField(prefix+".day"+i+".note","What I noticed",blank)}`).join("")}<h2>Weekly review</h2>${w.review.map((q,i)=>pField(prefix+".review"+i,q,blank)).join("")}${pField(prefix+".action","One action I will carry forward",blank)}${pField(prefix+".support","Support or adjustment",blank)}${blank?"<p>□ I have reviewed this week's learning.</p>":`<p><strong>Week reviewed:</strong> ${state.completed[n]?"Yes":"Not marked"}</p>`}</section>`;
 }
 function pGuide(n){
- const w=weeks[n-1];return `<h1>Week ${n} · Facilitator guide</h1><h2>${esc(w.title)}</h2><p>Suggested 60-minute session. Adapt to participant capacity; all disclosure is optional. Educational support, not clinical treatment.</p><h3>5 minutes — check-in</h3><p>${esc(w.guide.opening)}</p><h3>15 minutes — teaching & visual reflection</h3><p>${esc(w.guide.teaching)}</p>${pMotion(n)}<h4>${esc(visualData(n).title)}</h4><p>${esc(visualData(n).alt)} ${esc(visualData(n).intro)}</p><ul>${visualData(n).prompts.map(([label,q])=>"<li><strong>"+esc(label)+":</strong> "+esc(q)+"</li>").join("")}</ul><p>Play the short instructional film or use its walkthrough; offer the still image or a founder-led video if useful. No interpretation or disclosure is required.</p>${n===4?"<p><strong>Optional founder video:</strong> https://www.youtube.com/watch?v=fGTYjsTGLd4 — Use the written reflection if the video is unavailable. Participants are free to disagree or defer.</p>":""}<h3>20 minutes — practice</h3><p>${esc(w.guide.activity)}</p><h3>15 minutes — discussion</h3><ul>${w.guide.discussion.map(q=>"<li>"+esc(q)+"</li>").join("")}</ul><h3>5 minutes — close</h3><p>${esc(w.guide.close)}</p><p>Never record identifiable or confidential client information in a shared programme.</p>`;
+ const w=weeks[n-1];return `<h1>Week ${n} · Facilitator guide</h1><h2>${esc(w.title)}</h2><p>Suggested 60-minute session. Adapt to participant capacity; all disclosure is optional. Educational support, not clinical treatment.</p><h3>5 minutes — check-in</h3><p>${esc(w.guide.opening)}</p><h3>15 minutes — teaching & visual reflection</h3><p>${esc(w.guide.teaching)}</p>${pMotion(n)}<h4>${esc(visualData(n).title)}</h4><p>${esc(visualData(n).alt)} ${esc(visualData(n).intro)}</p><ul>${visualData(n).prompts.map(([label,q])=>"<li><strong>"+esc(label)+":</strong> "+esc(q)+"</li>").join("")}</ul><p>Play the short instructional film or use its walkthrough; offer the still image or a founder-led video if useful. No interpretation or disclosure is required.</p>${n===4?"<p><strong>Optional founder video:</strong> https://www.youtube.com/watch?v=fGTYjsTGLd4 — Use the written reflection if the video is unavailable. Participants are free to disagree or defer.</p>":""}<h3>20 minutes — practice</h3><p>${esc(w.guide.activity)}</p>${n===3?"<p>Invite the participant to try one Creative Studio activity, adapt it to their needs and reflect on enjoyment versus avoidance. Use the blank creative reflection sheet if useful.</p>":""}<h3>15 minutes — discussion</h3><ul>${w.guide.discussion.map(q=>"<li>"+esc(q)+"</li>").join("")}</ul><h3>5 minutes — close</h3><p>${esc(w.guide.close)}</p><p>Never record identifiable or confidential client information in a shared programme.</p>`;
 }
 function pPlanner(n,blank){
  const k="p"+n;return `<h1>Weekly planner · Week ${n}</h1>${pField(k+".start","Week beginning",blank)}${pField(k+".priority","My priority",blank)}${pField(k+".limit","A limit or support I need",blank)}${Array.from({length:7},(_,i)=>`<h3>Day ${i+1}${!blank&&val(k+".d"+i+".done")?" · Reviewed":""}</h3>${pField(k+".d"+i+".priority","Priority",blank)}${pField(k+".d"+i+".care","Recovery or support",blank)}${pField(k+".d"+i+".note","Reminder or reflection",blank)}`).join("")}${pField(k+".review","End-of-week review",blank)}`;
@@ -1158,6 +1461,7 @@ function printDoc(type,n,idx){
  let content="";
  if(type==="print-week"||type==="print-week-blank")content=pWeek(n,blank);
  else if(type==="print-guide")content=pGuide(n);
+ else if(type==="print-creative"||type==="print-creative-blank")content=pCreative(blank);
  else if(type==="print-menu"||type==="print-menu-blank")content=pMenu(n,idx,blank);
  else if(type==="print-core"||type==="print-core-blank")content=pCoreActivity(n,idx,blank);
  else if(type==="print-planner"||type==="print-planner-blank")content=pPlanner(plannerWeek,blank);
@@ -1184,6 +1488,8 @@ document.addEventListener("click",event=>{
  if(b.dataset.choice!==undefined){const n=Number(b.dataset.week),i=Number(b.dataset.choice),c=weeks[n-1].scenario.choices[i];if(!c)return;set("w"+n+".scenario",String(i));$$("[data-choice]").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#scenarioFeedback").textContent=c[1];$("#scenarioFeedback").hidden=false;return}
  if(b.dataset.delete){if(confirm("Delete this check-in from your programme?")){state.checkins=state.checkins.filter(x=>x.id!==b.dataset.delete);commit();render()}return}
  const a=b.dataset.action;
+ if(a==="open-creative"){if(state.mode==="guided"){guidedWeek=3;guidedTab="creative";if(page!=="week3"){go("week3");guidedTab="creative";render(true)}else render(true);}else{state.tabs[3]="creative";go("week3");}return;}
+ if(a?.startsWith("creative-")){creativeAction(a,b);return;}
  if(a==="read-section"){readSection(b);return;}
  if(a==="toggle-film-voice"){toggleFilmVoice(Number(b.dataset.week),b);return;}
  if(a==="play-motion"){playMotion(Number(b.dataset.week));return;}
@@ -1200,15 +1506,15 @@ document.addEventListener("click",event=>{
   else if(a==="studio-remove"){releaseStudioSource(n);render();}
   return;
  }
- if(a==="reset-guided"){resetGuided()}else if(a==="guided-launch"&&state.mode==="guided"){const n=Number(b.dataset.week),stage=b.dataset.stage;if(n<1||n>6||!["agenda","learn","visual","practise","menu","review","daily"].includes(stage))return;if(page!=="week"+n)go("week"+n);guidedWeek=n;guidedTab=stage;render(true)}else if(a==="pause-start"){beginPause()}else if(a==="pause-stop"){stopPause("Timer stopped. You may continue whenever you wish.")}else if(a==="pause-return"){go(pauseReturn)}else if(a==="load-video"){loadResourceVideo(Number(b.dataset.week),Number(b.dataset.index))}else if(a==="open-menu"){const n=Number(b.dataset.week);state.tabs[n]="menu";if(state.mode==="guided"){guidedWeek=n;guidedTab="menu"}go("week"+n)}else if(a==="open-review"){const n=Number(b.dataset.week);state.tabs[n]="review";if(state.mode==="guided"){guidedWeek=n;guidedTab="review"}go("week"+n)}else if(a==="return-wheel"){go(wheelReturn)}else if(a==="open-continuation"){state.tabs[6]="practise";go("week6")}else if(a==="save-checkin")recordCheckin();
+ if(a==="reset-guided"){resetGuided()}else if(a==="guided-launch"&&state.mode==="guided"){const n=Number(b.dataset.week),stage=b.dataset.stage;if(n<1||n>6||!["agenda","learn","visual","practise","menu","review","daily",...(n===3?["creative"]:[])].includes(stage))return;if(page!=="week"+n)go("week"+n);guidedWeek=n;guidedTab=stage;render(true)}else if(a==="pause-start"){beginPause()}else if(a==="pause-stop"){stopPause("Timer stopped. You may continue whenever you wish.")}else if(a==="pause-return"){go(pauseReturn)}else if(a==="load-video"){loadResourceVideo(Number(b.dataset.week),Number(b.dataset.index))}else if(a==="open-menu"){const n=Number(b.dataset.week);state.tabs[n]="menu";if(state.mode==="guided"){guidedWeek=n;guidedTab="menu"}go("week"+n)}else if(a==="open-review"){const n=Number(b.dataset.week);state.tabs[n]="review";if(state.mode==="guided"){guidedWeek=n;guidedTab="review"}go("week"+n)}else if(a==="return-wheel"){go(wheelReturn)}else if(a==="open-continuation"){state.tabs[6]="practise";go("week6")}else if(a==="save-checkin")recordCheckin();
  else if(a==="clear-signal")updateSignal("");
- else if(a==="next-tab"||a==="prev-tab"){const n=Number(b.dataset.week),tabs=tabOrder,i=tabs.indexOf(state.tabs[n]||"learn");state.tabs[n]=tabs[Math.max(0,Math.min(tabs.length-1,i+(a==="next-tab"?1:-1)))];commit();render(true)}
+ else if(a==="next-tab"||a==="prev-tab"){const n=Number(b.dataset.week),tabs=weekTabOrder(n),i=tabs.indexOf(state.tabs[n]||"learn");state.tabs[n]=tabs[Math.max(0,Math.min(tabs.length-1,i+(a==="next-tab"?1:-1)))];commit();render(true)}
  else if(a==="spin"){if(wheelBusy)return;const pool=emotions.filter(e=>e.word!==state.wheelPick);chooseEmotion(pool[Math.floor(Math.random()*pool.length)].word,true)}
  else if(a==="enable-save")enableSave();else if(a==="disable-save")disableSave();else if(a==="reset")resetAll();else if(a==="export")exportBackup();else if(a==="import")$("#importFile")?.click();else if(a&&a.startsWith("print-"))printDoc(a,Number(b.dataset.week),Number(b.dataset.index));
 });
-document.addEventListener("input",event=>{const el=event.target;if(el.dataset.key&&el.type!=="checkbox"&&el.tagName!=="SELECT")set(el.dataset.key,el.value)});
+document.addEventListener("input",event=>{const el=event.target;if(el.id==="creativeTempo"){set(creativeKey+"tempo",String(el.value));const out=$("#creativeTempoOut");if(out)out.textContent=el.value+" bpm";return;}if(el.dataset.key&&el.type!=="checkbox"&&el.tagName!=="SELECT")set(el.dataset.key,el.value)});
 document.addEventListener("change",event=>{
- const el=event.target;if(el.dataset.studioFile){useStudioFile(Number(el.dataset.studioFile),el.files?.[0]);return;}if(el.dataset.key){set(el.dataset.key,el.type==="checkbox"?el.checked:el.value);if(el.dataset.key.startsWith("baseline.i")&&page==="baseline"){const i=el.dataset.key.slice(-1);const label=$('label[for="f-final-i'+i+'"]');if(label&&label.nextElementSibling)label.nextElementSibling.textContent="Before: "+(el.value||"Not answered")}return}
+ const el=event.target;if(el.id==="creativePlant"){if(creativePlants.includes(el.value)){if(Number(val(creativeKey+"growth",0))>0&&!confirm("Change your virtual plant and begin again?")){el.value=val(creativeKey+"plant","Herb");return;}set(creativeKey+"plant",el.value);set(creativeKey+"growth","0");updateCreativeGarden();}return;}if(el.id==="creativeDanceMode"){stopCreativeDance();return;}if(el.id==="creativeDanceSound"){if(creativeDanceTimer!==null)stopCreativeDance();return;}if(el.dataset.studioFile){useStudioFile(Number(el.dataset.studioFile),el.files?.[0]);return;}if(el.dataset.key){set(el.dataset.key,el.type==="checkbox"?el.checked:el.value);if(el.dataset.key.startsWith("baseline.i")&&page==="baseline"){const i=el.dataset.key.slice(-1);const label=$('label[for="f-final-i'+i+'"]');if(label&&label.nextElementSibling)label.nextElementSibling.textContent="Before: "+(el.value||"Not answered")}return}
  if(el.dataset.complete){state.completed[Number(el.dataset.complete)]=el.checked;commit();updateNav();return}
  if(el.id==="guidedWeek"){guidedWeek=Number(el.value);guidedTab="agenda";render();return}
  if(el.id==="mobileNav")go(el.value);
@@ -1218,6 +1524,7 @@ document.addEventListener("change",event=>{
 });
 $("#independentMode").addEventListener("click",()=>switchMode("independent"));
 $("#guidedMode").addEventListener("click",()=>switchMode("guided"));
+document.addEventListener("visibilitychange",()=>{if(document.hidden){if(creativeBeatTimer!==null)stopCreativeBeat();if(creativeDanceTimer!==null)stopCreativeDance();stopCreativeSound();}});
 window.addEventListener("popstate",()=>{let p=location.hash.slice(1);if(state.mode==="guided"&&p.startsWith("week")&&Number(p.slice(4))!==guidedWeek)guidedTab="agenda";page=validPages.includes(p)?p:"home";render(true)});
 window.addEventListener("hashchange",()=>{const p=location.hash.slice(1);if(validPages.includes(p)&&p!==page){if(state.mode==="guided"&&p.startsWith("week")&&Number(p.slice(4))!==guidedWeek)guidedTab="agenda";page=p;render(true)}});
 window.addEventListener("storage",event=>{if(event.key===KEY&&persist){persist=false;saveError=false;status();alert("The programme's stored record was changed in another tab. Saving in this tab has stopped to avoid overwriting it. Export this tab's work if needed, then reload or re-enable saving on your private device.")}});
